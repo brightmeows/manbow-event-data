@@ -812,13 +812,13 @@ addr = [
     "(追加譜面のみ)",
 ]
 genre = "Digital J-POP"
-impr = "36"
-total = "61156.8"
-total_n = "33976"
-median = "955"
-avg = "943.77"
+impr = "37"
+total = "62848.8"
+total_n = "34916"
+median = "950"
+avg = "943.67"
 regist = "2026/10/01 23:09"
-update = "2026/11/26 18:45"
+update = "2026/11/29 09:51"
 
 [[entries]]
 no = "46"
@@ -892,13 +892,13 @@ title = "Dreamcrafter"
 size = "73869 KB"
 addr = ["https://drive.google.com/drive/folders/1Ugi_aaz4nT-o5J-SKM-8xyMEq45rz7Ay?usp=sharing"]
 genre = "Futurecore"
-impr = "33"
-total = "35095.7"
-total_n = "30518"
+impr = "34"
+total = "36188.2"
+total_n = "31468"
 median = "950"
-avg = "924.78"
+avg = "925.52"
 regist = "2026/10/01 23:09"
-update = "2026/11/28 22:43"
+update = "2026/11/29 09:52"
 
 [[entries]]
 no = "51"
@@ -1097,13 +1097,13 @@ addr = [
     "https://drive.google.com/file/d/14KvZY3tSZXus2vCoW54Iows-uruyH6tP/view?usp=sharing",
 ]
 genre = "Bota-House"
-impr = "38"
-total = "41991.1"
-total_n = "36514"
-median = "976.5"
-avg = "960.89"
+impr = "39"
+total = "43129.6"
+total_n = "37504"
+median = "980"
+avg = "961.64"
 regist = "2026/10/01 23:10"
-update = "2026/11/28 18:05"
+update = "2026/11/29 09:41"
 
 [[entries]]
 no = "61"
@@ -1298,13 +1298,13 @@ title = "Summer Memories"
 size = "37683 KB"
 addr = ["https://drive.google.com/file/d/1HN4MhWPC8v-9u72UlCoWbKltXCD0dsnT/view?usp=drive_link"]
 genre = "Uplifting Trance"
-impr = "32"
-total = "34089.45"
-total_n = "29643"
-median = "942.5"
-avg = "926.34"
+impr = "33"
+total = "35204.95"
+total_n = "30613"
+median = "945"
+avg = "927.66"
 regist = "2026/10/01 23:10"
-update = "2026/11/27 00:06"
+update = "2026/11/29 09:36"
 
 [[entries]]
 no = "71"
@@ -1804,13 +1804,13 @@ title = "混乱 -Confusion"
 size = "37000 KB"
 addr = ["https://1drv.ms/u/c/a0c1d9bf771fd1a1/IQDI7DUO_UMfSrjmgsDZV2XyARyzNVatEpaEsg9qfKIAOys?e=VJqiKr"]
 genre = "Hybrid Art"
-impr = "32"
-total = "32462.64"
-total_n = "28476"
-median = "932.5"
-avg = "889.87"
+impr = "33"
+total = "33557.04"
+total_n = "29436"
+median = "935"
+avg = "892"
 regist = "2026/10/01 23:13"
-update = "2026/11/26 15:52"
+update = "2026/11/29 09:35"
 
 [[entries]]
 no = "99"
@@ -2151,13 +2151,13 @@ addr = [
     "https://1drv.ms/u/c/a0c1d9bf771fd1a1/IQBSbiLpbxAPR66zoOOAxtL0AfT7b7fbXFYUcpu8Zy6rPWg?e=MW5weR",
 ]
 genre = "Power Metal"
-impr = "32"
-total = "34556.82"
-total_n = "30313"
+impr = "33"
+total = "35651.22"
+total_n = "31273"
 median = "970"
-avg = "947.28"
+avg = "947.66"
 regist = "2026/10/01 23:18"
-update = "2026/11/26 12:08"
+update = "2026/11/29 09:46"
 
 [[entries]]
 no = "118"
@@ -3811,13 +3811,13 @@ addr = [
     "https://bms.donbra-co.ltd/blob/bof2026/%5BDONBRA_CO.LTD%5Djellyfish_time_mpeg_ver1.0.7.zip",
 ]
 genre = "Paralyzed time"
-impr = "25"
-total = "28013.31"
-total_n = "23943"
-median = "984"
-avg = "957.72"
+impr = "26"
+total = "29159.91"
+total_n = "24923"
+median = "982"
+avg = "958.57"
 regist = "2026/10/12 00:52"
-update = "2026/11/28 01:32"
+update = "2026/11/29 09:48"
 
 [[entries]]
 no = "207"
@@ -4133,13 +4133,13 @@ addr = [
     "※どちらにも高画質BGA(mp4)が同梱されています。不要な場合は削除して下さい。",
 ]
 genre = "SUSPENSEFUL"
-impr = "30"
-total = "34035.56"
-total_n = "29341"
-median = "992.5"
-avg = "978.03"
+impr = "31"
+total = "35195.56"
+total_n = "30341"
+median = "995"
+avg = "978.74"
 regist = "2026/10/14 01:31"
-update = "2026/11/28 20:37"
+update = "2026/11/29 09:33"
 
 [[entries]]
 no = "225"
@@ -4503,13 +4503,13 @@ addr = [
     "https://bms.donbra-co.ltd/blob/bof2026/%5BDONBRA_CO.LTD%5Ddelta_mpeg_ver1.0.2.zip",
 ]
 genre = "HAPPY SPARKLE POP"
-impr = "26"
-total = "40240"
-total_n = "25150"
-median = "992.5"
-avg = "967.3"
+impr = "27"
+total = "41808"
+total_n = "26130"
+median = "990"
+avg = "967.77"
 regist = "2026/10/15 23:27"
-update = "2026/11/28 22:41"
+update = "2026/11/29 09:49"
 
 [[entries]]
 no = "245"
@@ -7583,13 +7583,13 @@ addr = [
     "(11/27 追加譜面(DP) / Readme追記)",
 ]
 genre = "novel"
-impr = "19"
-total = "21241.62"
-total_n = "18633"
-median = "995"
-avg = "980.68"
+impr = "20"
+total = "22370.22"
+total_n = "19623"
+median = "992.5"
+avg = "981.15"
 regist = "2026/10/19 22:44"
-update = "2026/11/28 14:09"
+update = "2026/11/29 09:53"
 
 [[entries]]
 no = "418"

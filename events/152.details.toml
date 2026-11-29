@@ -10844,12 +10844,13 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/lalotofficial/gokumetsu"]
-comment_updated = "2026年10月21日 01:33"
+comment_updated = "2026年11月29日 12:08"
 comment = """
-(2026年10月21日 01:33 更新)
-〈業務連絡〉
-[ABNORMAL]、[INSANE]、"Beyond the Black Wing"の３譜面は、BOF22ルール(bmsデータの修正は基本的に初稿時の各譜面のトータルノーツと演奏時間が変わっていなければ許容)にのっとったうえで、配置ミスのみ修正が行われております。わたくしの確認不足により、ご迷惑をおかけしております。
-すでに当該譜面をプレイしてくださった皆様には申し訳ございませんが、是非最新版のデータをDLし、お楽しみください。
+(2026年11月29日 12:08 更新)
+2026/11/29：
+・Bemuse対応。
+・不要ファイル「freecompress-極滅_bgaforLR2.mp4」を削除可能です。容量がかなり空きます。
+・制作予定だった譜面の制作を中止(´;ω;｀)。
 「君は、崩壊した世界の、その先の姿が見たいかい？」
 Team「デス一揆」 FINAL STRIKER WORK 「極滅」
 〈Charts〉
@@ -10861,12 +10862,10 @@ ABNORMAL : ☆7 (pattern by Lalot.)
 HARD : ☆10 (pattern by Lalot.)
 HYPER : ☆11 (pattern by Lalot.)
 ANOTHER : ☆12 (pattern by Lalot.)
-ANOMALY : UNDER CONSTRUCTION
+Re:ANOTHER : ☆12 (pattern by Lalot.)
 INSANE : ★20 (pattern by Lalot.)
-INFERNO : UNDER CONSTRUCTION
 [SPECIAL CHART]
 "Beyond the Black Wing" : ★99 (pattern by Lalot.)
-"Behind the Black Wing" : ★0 (pattern by Lalot.) / UNDER CONSTRUCTION
 〈Comments〉
 ・Lalot.
 時は2026年9月1日、アピール期間初日、自チームの音切りに失敗してガチ泣きしていた時の事。
@@ -10979,6 +10978,11 @@ NORMAL譜面をスクロール8倍のまま提出し、ご迷惑をおかけし�
 Fin."""
 
 [[details.revisions]]
+ver = "4"
+date = "2026/10/21 01:33"
+note = "ABNORMAL・Beyondtheblackwingの意図しないノート位置を修正。これに伴うノーツ数や再生時間、容量の変化はありません。度々の修正ご迷惑をおかけいたします。"
+
+[[details.revisions]]
 ver = "3"
 date = "2026/10/20 20:29"
 note = "SPI譜面に明らかな配置ミスが存在したためすべて修正しました。お手数おかけいたします。これによるノーツ数・再生時間の変化はありません。"
@@ -10994,9 +10998,9 @@ date = "2026/10/12 15:47"
 note = "初版公開"
 
 [[details.revisions]]
-ver = "4"
+ver = "5"
 date = ""
-note = "ABNORMAL・Beyondtheblackwingの意図しないノート位置を修正。これに伴うノーツ数や再生時間、容量の変化はありません。度々の修正ご迷惑をおかけいたします。"
+note = "ANOTHER譜面をナーフ修正した「Re:ANOTHER」譜面を別差分譜面として追加。"
 
 [[details]]
 num = "211"
@@ -16824,10 +16828,12 @@ tags = [
     "Player-beatoraja",
 ]
 production = "非公開"
+comment_updated = "2026年11月29日 12:56"
 comment = """
-BGAは制作中です。SPa譜面は、譜面修正／追加期間に更新されます。
-BGA is under construction. SPa charts will be updated during the chart revision/addition period.
-BGA制作中。SPa谱面将在谱面修正/追加期更新。
+(2026年11月29日 12:56 更新)
+BGAは制作中です。SPa譜面1枚を追加更新しました。
+BGA is under construction. SPa charts has already been updated.
+BGA制作中。SPa谱面已更新。
 AirporT
 感谢您能查看我的留言！
 继去年的“静かな夜、星明かりの夜”后，第二次参加bof，也是第一次在“豆”队参加比赛，请多多关照！！
@@ -16842,8 +16848,13 @@ Rain_Light 2026.10.19"""
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/19 05:27"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "An SPa chart has been added."
 
 [[details]]
 num = "336"

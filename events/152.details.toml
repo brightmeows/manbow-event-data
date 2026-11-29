@@ -4668,8 +4668,9 @@ tags = [
     "Difficulty-gorilla",
 ]
 production = "非公開"
-comment_updated = "2026年10月29日 01:21"
+comment_updated = "2026年11月30日 00:13"
 comment = """
+(2026年11月30日 00:13 更新)
 (2026年10月29日 01:21 更新)
 (2026年10月09日 15:29 更新)
 (2026年10月09日 06:11 更新)
@@ -4695,8 +4696,13 @@ EX ☆46"""
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/01 23:11"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "9K N,DP N/H譜面を追加"
 
 [[details]]
 num = "84"
@@ -8805,11 +8811,11 @@ note = "Revised the wrong statement of composer and BGA editor."
 
 [[details]]
 num = "170"
-artist = "Ju_E   URL"
+artist = "Ju_E  (movie : Ju_E, Panta Rhei, Gyriri) URL"
 genre = "Toytronica"
 genre_sub = "Original・Self"
 source = "-----"
-bga = "BGI(BGA) under construction・Unit"
+bga = "BGA include・Unit"
 charts = "CHART_3 (★x2～★x12)"
 bpm = "105"
 tags = [
@@ -8825,8 +8831,9 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/jyuri_music/bof22-toy-magica"]
-comment_updated = "2026年10月08日 11:25"
+comment_updated = "2026年11月29日 22:07"
 comment = """
+(2026年11月29日 22:07 更新)
 (2026年10月08日 11:25 更新)
 Ju_E (BMS / Music / Chart / Movie)
 안녕하세요, Ju_E입니다.
@@ -8852,8 +8859,13 @@ Ju_E님과는 같은 학교, 같은 동아리에서 함께 활동했었는데요
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/08 11:02"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "BGA and some keysound adjustments have been added"
 
 [[details]]
 num = "171"

@@ -32,13 +32,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/l8p13xrd9uylvpysqiexq/_ALYA_-_compact_.zip?rlkey=gmbn01213cl7th45a48efcr79&st=sumj9dyg&dl=1",
 ]
 genre = "Botanical Hi-Tech"
-impr = "65"
-total = "72246"
-total_n = "60205"
+impr = "67"
+total = "74260.8"
+total_n = "61884"
 median = "945"
-avg = "926.23"
+avg = "923.64"
 regist = "2026/10/01 23:01"
-update = "2026/11/29 14:03"
+update = "2026/11/30 02:16"
 
 [[entries]]
 no = "2"
@@ -48,13 +48,13 @@ title = "或る儀式について"
 size = "149386 KB"
 addr = ["https://www.dropbox.com/scl/fo/sb4adl5825v0do0myz8q3/AAIlUA3QK7m-EPpd4-2_RCw?rlkey=i6arsod7953alwggrj8sj145a&st=j0mgdm7j&e=2&dl=0"]
 genre = "モキュメンタリー"
-impr = "51"
-total = "55326.2"
-total_n = "47695"
-median = "965"
-avg = "935.19"
+impr = "52"
+total = "56463"
+total_n = "48675"
+median = "967.5"
+avg = "936.05"
 regist = "2026/10/01 23:02"
-update = "2026/11/29 14:05"
+update = "2026/11/30 00:59"
 
 [[entries]]
 no = "3"
@@ -64,13 +64,13 @@ title = "ムーンライズ・バニーガール"
 size = "65600 KB"
 addr = ["https://drive.google.com/file/d/1vZREc0IFtwMLG77MlNGPVW-cqGmV7CdJ/view?usp=drive_link"]
 genre = "アーバンナイトスラップ"
-impr = "66"
-total = "72626.58"
-total_n = "62074"
+impr = "67"
+total = "73784.88"
+total_n = "63064"
 median = "950"
-avg = "940.51"
+avg = "941.25"
 regist = "2026/10/01 23:02"
-update = "2026/11/29 14:06"
+update = "2026/11/30 02:30"
 
 [[entries]]
 no = "4"
@@ -96,13 +96,13 @@ title = "moso smoke"
 size = "43923 KB"
 addr = ["https://drive.google.com/uc?export=download&id=1yQM-Uw2coNhDHJDuPqMBeERYqkPuvlZA"]
 genre = "IDM"
-impr = "59"
-total = "60608.22"
-total_n = "54602"
-median = "961"
-avg = "925.45"
+impr = "61"
+total = "62717.22"
+total_n = "56502"
+median = "960"
+avg = "926.26"
 regist = "2026/10/01 23:02"
-update = "2026/11/28 03:02"
+update = "2026/11/30 02:16"
 
 [[entries]]
 no = "6"
@@ -112,13 +112,13 @@ title = "thaIassophobla"
 size = "94800 KB"
 addr = ["https://drive.google.com/drive/folders/1F_zO10gEGVlyuej_QGc60i4DhldNy-Lt?usp=sharing"]
 genre = "lndustrlaI Hardcore"
-impr = "47"
-total = "48190.08"
-total_n = "42272"
+impr = "48"
+total = "49278.78"
+total_n = "43227"
 median = "920"
-avg = "899.4"
+avg = "900.56"
 regist = "2026/10/01 23:03"
-update = "2026/11/27 21:40"
+update = "2026/11/30 01:00"
 
 [[entries]]
 no = "7"
@@ -128,13 +128,13 @@ title = "【業界初！】音ゲーが上達するエナジードリンクだ�
 size = "33439 KB"
 addr = ["https://drive.google.com/drive/folders/122Qp3w1y0_fcNzQAShTcyUF4bMMCBtA9?usp=drive_link"]
 genre = "あなたにオススメの動画"
-impr = "54"
-total = "56099.4"
-total_n = "49210"
-median = "940"
-avg = "911.29"
+impr = "57"
+total = "58926.6"
+total_n = "51690"
+median = "935"
+avg = "906.84"
 regist = "2026/10/01 23:03"
-update = "2026/11/29 14:07"
+update = "2026/11/30 02:29"
 
 [[entries]]
 no = "8"
@@ -144,13 +144,13 @@ title = "クレオメ"
 size = "100123 KB"
 addr = ["https://drive.google.com/file/d/13w8ZBHwd8cNgQjrAu-DdslOY1mDw2YKZ/view?usp=sharing"]
 genre = "objet a"
-impr = "87"
-total = "98398.17"
-total_n = "84101"
+impr = "89"
+total = "100703.07"
+total_n = "86071"
 median = "987"
-avg = "966.67"
+avg = "967.08"
 regist = "2026/10/01 23:03"
-update = "2026/11/29 14:08"
+update = "2026/11/30 00:10"
 
 [[entries]]
 no = "9"
@@ -165,13 +165,13 @@ addr = [
     "https://drive.google.com/file/d/1DJO0myXCu6FEr0Tz---Xxp6l4duQMV5W/view?usp=drive_link",
 ]
 genre = "Future ArtCore"
-impr = "42"
-total = "43817.3"
-total_n = "38102"
+impr = "43"
+total = "44898.3"
+total_n = "39042"
 median = "930"
-avg = "907.19"
+avg = "907.95"
 regist = "2026/10/01 23:03"
-update = "2026/11/26 15:52"
+update = "2026/11/30 01:02"
 
 [[entries]]
 no = "10"
@@ -181,13 +181,13 @@ title = "ECHO 3001 (For All Oldskool Ravers)"
 size = "80953 KB"
 addr = ["https://drive.google.com/file/d/1N0Gx5m6PJzKF0_nK_eAeZR5QnRzfPbAt/view?usp=drive_link"]
 genre = "HARD DANCE"
-impr = "53"
-total = "55396.65"
-total_n = "48171"
+impr = "54"
+total = "56431.65"
+total_n = "49071"
 median = "940"
-avg = "908.88"
+avg = "908.72"
 regist = "2026/10/01 23:03"
-update = "2026/11/28 17:55"
+update = "2026/11/29 23:29"
 
 [[entries]]
 no = "11"
@@ -200,13 +200,13 @@ addr = [
     "https://kagiusagi.official.jp/bms/icy_aquaria.zip",
 ]
 genre = "Icy House"
-impr = "42"
-total = "45925.56"
-total_n = "39591"
-median = "952.5"
-avg = "942.64"
+impr = "45"
+total = "49208.36"
+total_n = "42421"
+median = "950"
+avg = "942.68"
 regist = "2026/10/01 23:03"
-update = "2026/11/29 14:09"
+update = "2026/11/29 23:45"
 
 [[entries]]
 no = "12"
@@ -216,13 +216,13 @@ title = "鬼車玖伶鳴"
 size = "210319 KB"
 addr = ["https://drive.google.com/file/d/1B3PK-I-qaesUQ6foKZDAzhRwoAFN0Qd1/view?usp=share_link"]
 genre = "Curia Wisteriae"
-impr = "53"
-total = "57511.64"
-total_n = "49579"
+impr = "55"
+total = "59530.04"
+total_n = "51319"
 median = "950"
-avg = "935.45"
+avg = "933.07"
 regist = "2026/10/01 23:03"
-update = "2026/11/29 14:11"
+update = "2026/11/30 01:04"
 
 [[entries]]
 no = "13"
@@ -285,13 +285,13 @@ title = "36.8℃"
 size = "950000 KB"
 addr = ["https://drive.google.com/file/d/1tIoJfiQPxiL-yw0nQ0V_SA3C9eIrVGmV/view?usp=sharing"]
 genre = "alternative electro pop"
-impr = "68"
-total = "75012.2"
-total_n = "65228"
-median = "982.5"
-avg = "959.23"
+impr = "72"
+total = "79255.7"
+total_n = "68918"
+median = "980.5"
+avg = "957.19"
 regist = "2026/10/01 23:04"
-update = "2026/11/29 14:14"
+update = "2026/11/30 02:26"
 
 [[entries]]
 no = "17"
@@ -301,13 +301,13 @@ title = "Crimson Pure, the Star"
 size = "56898 KB"
 addr = ["https://www.dropbox.com/scl/fi/0j1nev6atgmsn0oepoubt/omi-Crimson_Pure_the_Star_ogg.zip?rlkey=na7ttp5gbstw9aoripumvzmov&st=r69sotho&dl=1"]
 genre = "TRANCE / REQUIEM"
-impr = "48"
-total = "52005.3"
-total_n = "45222"
+impr = "49"
+total = "53063.3"
+total_n = "46142"
 median = "953"
-avg = "942.12"
+avg = "941.67"
 regist = "2026/10/01 23:05"
-update = "2026/11/29 14:16"
+update = "2026/11/29 22:13"
 
 [[entries]]
 no = "18"
@@ -317,13 +317,13 @@ title = "複合魔法「硬核破壊暗黒魔炎」"
 size = "494000 KB"
 addr = ["https://www.dropbox.com/scl/fi/5a0u2u8rcukd1pewr4kbo/ogg.zip?rlkey=j83e9gwczz1tanftwlmsaagri&st=j1ul6gws&dl=0"]
 genre = "Hardcore"
-impr = "34"
-total = "31447.9"
-total_n = "27346"
-median = "842.5"
-avg = "804.29"
+impr = "36"
+total = "33216.6"
+total_n = "28884"
+median = "833"
+avg = "802.33"
 regist = "2026/10/01 23:05"
-update = "2026/11/27 22:20"
+update = "2026/11/30 01:11"
 
 [[entries]]
 no = "19"
@@ -356,13 +356,13 @@ addr = [
     "※BGAについて、mpg形式とmp4形式の両方を同梱しています。",
 ]
 genre = "EXHAUSTIVE TRANCECORE"
-impr = "57"
-total = "87643.2"
-total_n = "54777"
+impr = "59"
+total = "90747.2"
+total_n = "56717"
 median = "980"
-avg = "961"
+avg = "961.3"
 regist = "2026/10/01 23:05"
-update = "2026/11/29 14:17"
+update = "2026/11/30 02:24"
 
 [[entries]]
 no = "21"
@@ -372,13 +372,13 @@ title = "Cuz I Need U Now"
 size = "33500 KB"
 addr = ["https://1drv.ms/u/c/a0c1d9bf771fd1a1/IQAR1JEQUEgiR67s9V9BE83gATksLJKFL6sdE0rVwQPxwpY?e=OdaoBV"]
 genre = "Dancefloor Drum'n'Bass"
-impr = "49"
-total = "52311.18"
-total_n = "45887"
+impr = "51"
+total = "54385.98"
+total_n = "47707"
 median = "950"
-avg = "936.46"
+avg = "935.43"
 regist = "2026/10/01 23:05"
-update = "2026/11/27 23:49"
+update = "2026/11/29 23:12"
 
 [[entries]]
 no = "22"
@@ -388,13 +388,13 @@ title = "Will of the Galaxy"
 size = "151000 KB"
 addr = ["https://drive.google.com/file/d/1BhiEjAouma5dhGAz5lDNfLCDC6LzsuxJ/view?usp=sharing"]
 genre = "Galactic Raw Trance"
-impr = "34"
-total = "35848.44"
-total_n = "31446"
+impr = "35"
+total = "36885.84"
+total_n = "32356"
 median = "940"
-avg = "924.88"
+avg = "924.45"
 regist = "2026/10/01 23:05"
-update = "2026/11/29 12:31"
+update = "2026/11/30 01:13"
 
 [[entries]]
 no = "23"
@@ -404,13 +404,13 @@ title = "泡沫のセイレーン"
 size = "162555 KB"
 addr = ["https://drive.google.com/file/d/1Dk49XF7KInBAvfa6qUH1CqAeHEuKE0XU/view?usp=sharing"]
 genre = "Aquatic Hard Renaissance"
-impr = "39"
-total = "42152.76"
-total_n = "36028"
-median = "954"
-avg = "923.79"
+impr = "42"
+total = "45504.81"
+total_n = "38893"
+median = "954.5"
+avg = "926.02"
 regist = "2026/10/01 23:05"
-update = "2026/11/28 18:48"
+update = "2026/11/30 01:14"
 
 [[entries]]
 no = "24"
@@ -446,13 +446,13 @@ addr = [
     "https://drive.google.com/file/d/1htiF85XYqUrKk_2eF9gxVuHGoBekekud/view?usp=drive_link",
 ]
 genre = "賭け電波"
-impr = "45"
-total = "45300.18"
-total_n = "39737"
-median = "901"
-avg = "883.04"
+impr = "46"
+total = "46348.98"
+total_n = "40657"
+median = "903"
+avg = "883.84"
 regist = "2026/10/01 23:06"
-update = "2026/11/28 19:24"
+update = "2026/11/30 02:26"
 
 [[entries]]
 no = "26"
@@ -467,13 +467,13 @@ addr = [
     "https://drive.google.com/file/d/1Dtm-peUbu8_LWil9mpLfLK4BFzQvfF17/view?usp=sharing",
 ]
 genre = "Dist.Guitar vs Uplifting Trance"
-impr = "48"
-total = "53114.49"
-total_n = "45397"
-median = "955"
-avg = "945.77"
+impr = "49"
+total = "54283.32"
+total_n = "46396"
+median = "960"
+avg = "946.85"
 regist = "2026/10/01 23:06"
-update = "2026/11/29 14:18"
+update = "2026/11/30 01:15"
 
 [[entries]]
 no = "27"
@@ -499,13 +499,13 @@ title = "Cold Rain"
 size = "20356 KB"
 addr = ["https://drive.google.com/file/d/1VCvsQIzqqNuC74N8b1DtSrd-z6hdS3QF/view?usp=drive_link"]
 genre = "Trance"
-impr = "47"
-total = "50272.57"
-total_n = "44489"
+impr = "48"
+total = "51289.57"
+total_n = "45389"
 median = "960"
-avg = "946.57"
+avg = "945.6"
 regist = "2026/10/01 23:07"
-update = "2026/11/29 15:56"
+update = "2026/11/29 23:08"
 
 [[entries]]
 no = "29"
@@ -515,13 +515,13 @@ title = "DECISIVE[×]BREAKER"
 size = "108000 KB"
 addr = ["https://drive.google.com/file/d/1xXq_SY0dLQtFMzgO0gS020i05d1oyPmK/view?usp=drive_link"]
 genre = "MELODIC GAMING HARDCORE"
-impr = "45"
-total = "48378.2"
-total_n = "42068"
+impr = "46"
+total = "49470.7"
+total_n = "43018"
 median = "950"
-avg = "934.84"
+avg = "935.17"
 regist = "2026/10/01 23:07"
-update = "2026/11/28 10:18"
+update = "2026/11/30 01:16"
 
 [[entries]]
 no = "30"
@@ -554,13 +554,13 @@ addr = [
     "https://1drv.ms/u/c/a0c1d9bf771fd1a1/IQCuczk4j7JdSrHQm74qI-4UAWy-c2NkCN18Yp8hx5NLPns?e=GduGFv",
 ]
 genre = "Yin-Yang Ethos"
-impr = "39"
-total = "66238.2"
-total_n = "36799"
-median = "950"
-avg = "943.56"
+impr = "40"
+total = "68020.2"
+total_n = "37789"
+median = "952.5"
+avg = "944.72"
 regist = "2026/10/01 23:07"
-update = "2026/11/27 22:58"
+update = "2026/11/30 01:17"
 
 [[entries]]
 no = "32"
@@ -570,13 +570,13 @@ title = "永恒回響 -Eternal Echo-"
 size = "67499 KB"
 addr = ["https://drive.google.com/file/d/1ZD0leoMC6x6nuZVYzbXLGzTxcRiBPof-/view?usp=drive_link"]
 genre = "Colorbass & Happycore"
-impr = "36"
-total = "38947.05"
-total_n = "33867"
+impr = "37"
+total = "40085.55"
+total_n = "34857"
 median = "960"
-avg = "940.75"
+avg = "942.08"
 regist = "2026/10/01 23:07"
-update = "2026/11/28 08:47"
+update = "2026/11/30 01:21"
 
 [[entries]]
 no = "33"
@@ -614,13 +614,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/tkb82bdpddszxdvsqlqo6/Crim-Nanakusa-_wav.7z?rlkey=5ppr0nxj8w5q06v55oyuygdgt&st=u765t8pf&dl=1",
 ]
 genre = "Protean"
-impr = "42"
-total = "71575.2"
-total_n = "39764"
+impr = "43"
+total = "73213.2"
+total_n = "40674"
 median = "975"
-avg = "946.76"
+avg = "945.9"
 regist = "2026/10/01 23:07"
-update = "2026/11/26 18:35"
+update = "2026/11/30 00:50"
 
 [[entries]]
 no = "35"
@@ -635,13 +635,13 @@ addr = [
     "https://drive.google.com/uc?export=download&id=1hwGygDhgFFDF_BPzIGLOJvcBQipF0lOB",
 ]
 genre = "Arcade Dye"
-impr = "41"
-total = "54226.08"
-total_n = "37657"
-median = "940"
-avg = "918.46"
+impr = "42"
+total = "55608.48"
+total_n = "38617"
+median = "942.5"
+avg = "919.45"
 regist = "2026/10/01 23:07"
-update = "2026/11/29 14:20"
+update = "2026/11/30 01:21"
 
 [[entries]]
 no = "36"
@@ -656,13 +656,13 @@ addr = [
     "https://drive.google.com/file/d/16ed0EYpziqNNFccj0M_xyM0Wcg2VXspu/view?usp=sharing",
 ]
 genre = "farewell"
-impr = "57"
-total = "63976.77"
-total_n = "54681"
+impr = "60"
+total = "67065.57"
+total_n = "57321"
 median = "990"
-avg = "959.31"
+avg = "955.35"
 regist = "2026/10/01 23:08"
-update = "2026/11/29 14:21"
+update = "2026/11/30 01:24"
 
 [[entries]]
 no = "37"
@@ -704,13 +704,13 @@ title = "Chronic dream"
 size = "190700 KB"
 addr = ["https://drive.google.com/file/d/1bb8T_2Ob8K86ay5btmOqZxhHUVVd9nqQ/view?usp=drive_link"]
 genre = "Orchestral"
-impr = "22"
-total = "22226.49"
-total_n = "18997"
-median = "885"
-avg = "863.5"
+impr = "23"
+total = "23314.59"
+total_n = "19927"
+median = "890"
+avg = "866.39"
 regist = "2026/10/01 23:08"
-update = "2026/11/22 21:47"
+update = "2026/11/30 01:25"
 
 [[entries]]
 no = "40"
@@ -736,13 +736,13 @@ title = "2016年1月"
 size = "67891 KB"
 addr = ["https://www.mediafire.com/file/2x38z4g8314eh1c/2016.1_BMS_ogg.zip/file"]
 genre = "Artcore."
-impr = "30"
-total = "29242.2"
-total_n = "25428"
-median = "890"
-avg = "847.6"
+impr = "31"
+total = "30148.4"
+total_n = "26216"
+median = "880"
+avg = "845.67"
 regist = "2026/10/01 23:08"
-update = "2026/11/29 12:25"
+update = "2026/11/30 01:34"
 
 [[entries]]
 no = "42"
@@ -759,13 +759,13 @@ addr = [
     "(2026年11月17日に追加された譜面を含めた全体ファイル)",
 ]
 genre = "GUTAI Music"
-impr = "24"
-total = "34632"
-total_n = "21645"
+impr = "25"
+total = "35892.8"
+total_n = "22433"
 median = "920"
-avg = "901.87"
+avg = "897.32"
 regist = "2026/10/01 23:08"
-update = "2026/11/22 21:49"
+update = "2026/11/30 01:35"
 
 [[entries]]
 no = "43"
@@ -775,13 +775,13 @@ title = "blue spells"
 size = "58530 KB"
 addr = ["https://drive.google.com/drive/folders/1oBbLQUwarD3Q8aPS0YcTbY8OtyjgMNdg?usp=drive_link"]
 genre = "Hardstyle"
-impr = "46"
-total = "49776.6"
-total_n = "43284"
-median = "969.5"
-avg = "940.95"
+impr = "48"
+total = "51754.6"
+total_n = "45004"
+median = "967"
+avg = "937.58"
 regist = "2026/10/01 23:08"
-update = "2026/11/29 14:22"
+update = "2026/11/30 00:51"
 
 [[entries]]
 no = "44"
@@ -791,13 +791,13 @@ title = "Jacaranda!!"
 size = "63967 KB"
 addr = ["https://drive.google.com/file/d/1s1fM5Zzb3rJps4m8WMg3RDDDqlxy9LAy"]
 genre = "Future Briddim"
-impr = "42"
-total = "45341.22"
-total_n = "39773"
+impr = "43"
+total = "46447.02"
+total_n = "40743"
 median = "950"
-avg = "946.97"
+avg = "947.51"
 regist = "2026/10/01 23:08"
-update = "2026/11/29 14:23"
+update = "2026/11/30 01:37"
 
 [[entries]]
 no = "45"
@@ -844,13 +844,13 @@ title = "Bille Coloree #13"
 size = "99328 KB"
 addr = ["https://wakaba-shirasu.info/MyBMS/Sorako_Bille_Coloree13.zip"]
 genre = "Microtonal bells"
-impr = "25"
-total = "22811.49"
-total_n = "19497"
-median = "845"
-avg = "779.88"
+impr = "26"
+total = "23887.89"
+total_n = "20417"
+median = "847.5"
+avg = "785.26"
 regist = "2026/10/01 23:09"
-update = "2026/11/26 23:54"
+update = "2026/11/30 01:38"
 
 [[entries]]
 no = "48"
@@ -860,13 +860,13 @@ title = "RIDE ON"
 size = "53244 KB"
 addr = ["https://drive.google.com/file/d/1OEPJiwsJnjEnzs70srnVWFDZw8NM5mLj/view?usp=sharing"]
 genre = "Rally House"
-impr = "42"
-total = "45996.32"
-total_n = "39652"
+impr = "44"
+total = "48240.92"
+total_n = "41587"
 median = "955"
-avg = "944.09"
+avg = "945.15"
 regist = "2026/10/01 23:09"
-update = "2026/11/29 15:40"
+update = "2026/11/30 00:02"
 
 [[entries]]
 no = "49"
@@ -892,13 +892,13 @@ title = "Dreamcrafter"
 size = "73869 KB"
 addr = ["https://drive.google.com/drive/folders/1Ugi_aaz4nT-o5J-SKM-8xyMEq45rz7Ay?usp=sharing"]
 genre = "Futurecore"
-impr = "34"
-total = "36188.2"
-total_n = "31468"
+impr = "36"
+total = "38390.45"
+total_n = "33383"
 median = "950"
-avg = "925.52"
+avg = "927.3"
 regist = "2026/10/01 23:09"
-update = "2026/11/29 09:52"
+update = "2026/11/30 01:40"
 
 [[entries]]
 no = "51"
@@ -959,13 +959,13 @@ addr = [
     "https://1drv.ms/u/c/a0c1d9bf771fd1a1/IQBHlfTmUOloTaMyt0Mnnd6EAeAi56k83eAFd07gZBrDUAA?e=wjVPx5",
 ]
 genre = "Electro House"
-impr = "37"
-total = "39453.05"
-total_n = "34307"
+impr = "38"
+total = "40545.55"
+total_n = "35257"
 median = "950"
-avg = "927.21"
+avg = "927.81"
 regist = "2026/10/01 23:09"
-update = "2026/11/26 12:08"
+update = "2026/11/30 01:44"
 
 [[entries]]
 no = "54"
@@ -975,13 +975,13 @@ title = "Wraith.Mourn.Curse"
 size = "114000 KB"
 addr = ["https://drive.google.com/file/d/1iaZWBu5kDWTO2XGrUJa2WUfK8EPIbMXJ/view?usp=drive_link"]
 genre = "Carnacore"
-impr = "25"
-total = "25252.11"
-total_n = "22347"
-median = "920"
-avg = "893.88"
+impr = "26"
+total = "26314.31"
+total_n = "23287"
+median = "922.5"
+avg = "895.65"
 regist = "2026/10/01 23:09"
-update = "2026/11/28 02:16"
+update = "2026/11/30 01:46"
 
 [[entries]]
 no = "55"
@@ -1014,13 +1014,13 @@ addr = [
     "https://drive.google.com/file/d/1RPX0BAHN5RcSqZE9V8iHGkDDAZcp2d57/view?usp=drive_link",
 ]
 genre = "TRANCECORE"
-impr = "39"
-total = "41507.12"
-total_n = "35782"
+impr = "40"
+total = "42667.12"
+total_n = "36782"
 median = "950"
-avg = "917.48"
+avg = "919.55"
 regist = "2026/10/01 23:09"
-update = "2026/11/28 01:12"
+update = "2026/11/30 01:14"
 
 [[entries]]
 no = "57"
@@ -1030,13 +1030,13 @@ title = "Spaceship"
 size = "75576 KB"
 addr = ["https://drive.google.com/file/d/17IdWhwSt2yacUaoODZk3rAmF4_AZf5as/view?usp=sharing"]
 genre = "Footwork"
-impr = "24"
-total = "25932.5"
-total_n = "22550"
-median = "972"
-avg = "939.58"
+impr = "25"
+total = "27081.35"
+total_n = "23549"
+median = "974"
+avg = "941.96"
 regist = "2026/10/01 23:09"
-update = "2026/11/28 10:50"
+update = "2026/11/30 01:48"
 
 [[entries]]
 no = "58"
@@ -1049,13 +1049,13 @@ addr = [
     "https://kagiusagi.official.jp/bms/KyoukasuigetsuKagiUsaMetal.zip",
 ]
 genre = "KIRBY METAL"
-impr = "35"
-total = "37978.75"
-total_n = "33025"
+impr = "37"
+total = "40209.75"
+total_n = "34965"
 median = "960"
-avg = "943.57"
+avg = "945"
 regist = "2026/10/01 23:09"
-update = "2026/11/29 17:11"
+update = "2026/11/30 02:12"
 
 [[entries]]
 no = "59"
@@ -1076,13 +1076,13 @@ addr = [
     "密码:0000",
 ]
 genre = "Nebulacore"
-impr = "32"
-total = "34566.7"
-total_n = "30058"
+impr = "35"
+total = "37798.2"
+total_n = "32868"
 median = "960"
-avg = "939.31"
+avg = "939.08"
 regist = "2026/10/01 23:09"
-update = "2026/11/29 17:50"
+update = "2026/11/30 01:49"
 
 [[entries]]
 no = "60"
@@ -1113,13 +1113,13 @@ title = "straight, no chaser"
 size = "57000 KB"
 addr = ["https://drive.google.com/file/d/15sUpR5q96M-bOAdpDPXa0nb68eE6xpCA/view?usp=sharing"]
 genre = "blues"
-impr = "21"
-total = "21905.91"
-total_n = "18723"
+impr = "23"
+total = "24175.71"
+total_n = "20663"
 median = "900"
-avg = "891.57"
+avg = "898.39"
 regist = "2026/10/01 23:10"
-update = "2026/11/24 23:29"
+update = "2026/11/30 01:56"
 
 [[entries]]
 no = "62"
@@ -1134,13 +1134,13 @@ addr = [
     "https://mega.nz/file/o5pBiSiA#TPvlg-ZSHlpeRx4hnMjTZksUH9Ad7rP5lxmLnuKFYpg",
 ]
 genre = "sampled breaktanica"
-impr = "36"
-total = "39005.7"
-total_n = "33918"
-median = "965"
-avg = "942.16"
+impr = "38"
+total = "41207.95"
+total_n = "35833"
+median = "962.5"
+avg = "942.97"
 regist = "2026/10/01 23:10"
-update = "2026/11/29 14:28"
+update = "2026/11/30 01:59"
 
 [[entries]]
 no = "63"
@@ -1158,13 +1158,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/obnj4xdseyz1975hijwwf/legend_g-ranker_patch_20261028.zip?rlkey=9qztokj8r5lxyy00eny6jfdbk&st=zxi665pt&dl=0",
 ]
 genre = "J-CORE"
-impr = "34"
-total = "34842.92"
-total_n = "30037"
+impr = "35"
+total = "35933.32"
+total_n = "30977"
 median = "900"
-avg = "883.44"
+avg = "885.05"
 regist = "2026/10/01 23:10"
-update = "2026/11/26 23:43"
+update = "2026/11/29 19:17"
 
 [[entries]]
 no = "64"
@@ -1193,13 +1193,13 @@ addr = [
     "https://drive.google.com/file/d/1X1UtPp-sxH0uoCyy2wVvELl7pCaBQlJE/view?usp=sharing",
 ]
 genre = "CHRONICLE"
-impr = "56"
-total = "62541.18"
-total_n = "53454"
+impr = "60"
+total = "67107.69"
+total_n = "57357"
 median = "985"
-avg = "954.53"
+avg = "955.95"
 regist = "2026/10/01 23:10"
-update = "2026/11/29 14:29"
+update = "2026/11/29 22:54"
 
 [[entries]]
 no = "65"
@@ -1209,13 +1209,13 @@ title = "PHANTOM DIGITAL"
 size = "53758 KB"
 addr = ["https://drive.google.com/file/d/1Ol01OpGWzGa1QWvvR-VGGYeQEGNrLz-s/view?usp=drive_link"]
 genre = """"RAVIN' IN THE DARK""""
-impr = "33"
-total = "35864.88"
-total_n = "30918"
-median = "960"
-avg = "936.9"
+impr = "37"
+total = "40388.88"
+total_n = "34818"
+median = "970"
+avg = "941.02"
 regist = "2026/10/01 23:10"
-update = "2026/11/28 20:11"
+update = "2026/11/30 02:00"
 
 [[entries]]
 no = "66"
@@ -1225,13 +1225,13 @@ title = "TOXIC ENGINE"
 size = "166701 KB"
 addr = ["https://www.dropbox.com/scl/fi/z4ecbiyur8ckdn7pasy6y/TOXIC_ENGINE_ogg.zip?rlkey=fdazonxe3lz2kwzuqr6vnxx9d&st=vb3n1jv8&dl=0"]
 genre = "SPEED HOUSE"
-impr = "47"
-total = "52691.84"
-total_n = "45424"
-median = "975"
-avg = "966.46"
+impr = "50"
+total = "56164.88"
+total_n = "48418"
+median = "980"
+avg = "968.36"
 regist = "2026/10/01 23:10"
-update = "2026/11/29 14:30"
+update = "2026/11/30 00:06"
 
 [[entries]]
 no = "67"
@@ -1250,13 +1250,13 @@ addr = [
     "https://drive.google.com/file/d/17UPXb_0g9spKrvHl0OekICCo4audxiox/view?usp=sharing",
 ]
 genre = "Artstep"
-impr = "65"
-total = "71722.05"
-total_n = "62367"
-median = "970"
-avg = "959.49"
+impr = "67"
+total = "73981.8"
+total_n = "64332"
+median = "975"
+avg = "960.17"
 regist = "2026/10/01 23:10"
-update = "2026/11/28 05:34"
+update = "2026/11/30 02:01"
 
 [[entries]]
 no = "68"
@@ -1266,13 +1266,13 @@ title = "Counsel"
 size = "300000 KB"
 addr = ["https://drive.google.com/file/d/1oGGwm8NkWSUEpjZr8z-yamaRkrCgKXJ1/view?usp=sharing"]
 genre = "Drum and Bass"
-impr = "20"
-total = "20792.07"
-total_n = "17771"
+impr = "21"
+total = "21909.42"
+total_n = "18726"
 median = "900"
-avg = "888.55"
+avg = "891.71"
 regist = "2026/10/01 23:10"
-update = "2026/11/22 22:03"
+update = "2026/11/29 19:56"
 
 [[entries]]
 no = "69"
@@ -1298,13 +1298,13 @@ title = "Summer Memories"
 size = "37683 KB"
 addr = ["https://drive.google.com/file/d/1HN4MhWPC8v-9u72UlCoWbKltXCD0dsnT/view?usp=drive_link"]
 genre = "Uplifting Trance"
-impr = "33"
-total = "35204.95"
-total_n = "30613"
+impr = "35"
+total = "37430.2"
+total_n = "32548"
 median = "945"
-avg = "927.66"
+avg = "929.94"
 regist = "2026/10/01 23:10"
-update = "2026/11/29 09:36"
+update = "2026/11/30 02:02"
 
 [[entries]]
 no = "71"
@@ -1314,13 +1314,13 @@ title = "Five In The Falsification"
 size = "108688 KB"
 addr = ["https://drive.google.com/file/d/1Oh_QT0SdrOj1LTI7mkwt77ZU9U8kxjhT/view?usp=sharing"]
 genre = "Art Djent"
-impr = "28"
-total = "29765.45"
-total_n = "25883"
-median = "952.5"
-avg = "924.39"
+impr = "29"
+total = "30915.45"
+total_n = "26883"
+median = "955"
+avg = "927"
 regist = "2026/10/01 23:10"
-update = "2026/11/29 14:31"
+update = "2026/11/29 23:32"
 
 [[entries]]
 no = "72"
@@ -1390,13 +1390,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/kqouxagp8o6c4aaovfgie/KaKi-ABLD_ogg.zip?rlkey=tb8mxv3hf4po01exyshd6ko89&st=kjdnw19v&dl=1",
 ]
 genre = "Acid / Hard Techno"
-impr = "43"
-total = "74750.4"
-total_n = "41528"
+impr = "45"
+total = "78260.4"
+total_n = "43478"
 median = "975"
-avg = "965.76"
+avg = "966.17"
 regist = "2026/10/01 23:10"
-update = "2026/11/28 14:45"
+update = "2026/11/29 23:39"
 
 [[entries]]
 no = "76"
@@ -1455,13 +1455,13 @@ addr = [
     "https://drive.google.com/file/d/13cLCVUGEsKbksjoZ95Xjdj3TMloPwcx9/view?usp=drive_link",
 ]
 genre = "OrientStep"
-impr = "44"
-total = "47990.65"
-total_n = "41731"
-median = "967.5"
-avg = "948.43"
+impr = "45"
+total = "49094.65"
+total_n = "42691"
+median = "965"
+avg = "948.68"
 regist = "2026/10/01 23:11"
-update = "2026/11/28 17:56"
+update = "2026/11/29 21:53"
 
 [[entries]]
 no = "79"
@@ -1522,13 +1522,13 @@ title = "cryona"
 size = "103974 KB"
 addr = ["https://www.dropbox.com/scl/fi/9o0lrhckadtda3n1b4au2/cryona_ogg.zip?rlkey=oziy22rqwr7wtbrj66msowq0i&st=ti2g72o2&dl=0"]
 genre = "Mother's Lap / トランスコア"
-impr = "36"
-total = "37956.9"
-total_n = "33006"
-median = "937.5"
-avg = "916.83"
+impr = "38"
+total = "40159.15"
+total_n = "34921"
+median = "942.5"
+avg = "918.97"
 regist = "2026/10/01 23:11"
-update = "2026/11/29 14:33"
+update = "2026/11/29 22:21"
 
 [[entries]]
 no = "83"
@@ -1536,7 +1536,12 @@ name = "MiKaDo feat. A.Dokuga"
 team = "#KaMiHalBand"
 title = "紅キ契ノ鎮魂華"
 size = "124000 KB"
-addr = ["https://drive.google.com/file/d/1Eh6CMXCyKc5HF8wVDc5I4UGksUH2pYat/view?usp=sharing"]
+addr = [
+    "https://drive.google.com/file/d/1Eh6CMXCyKc5HF8wVDc5I4UGksUH2pYat/view?usp=sharing",
+    "（本体+追加譜面同梱済み）",
+    "https://drive.google.com/file/d/1mXTDfXxZbcPR8WMYdSk-0agrbVuSAAy8/view?usp=sharing",
+    "（追加譜面のみ）",
+]
 genre = "Gothic Rock"
 impr = "43"
 total = "47194.6"
@@ -1544,7 +1549,7 @@ total_n = "40685"
 median = "960"
 avg = "946.16"
 regist = "2026/10/01 23:11"
-update = "2026/11/29 14:34"
+update = "2026/11/30 00:13"
 
 [[entries]]
 no = "84"
@@ -1646,13 +1651,13 @@ title = "L'eau à Paris"
 size = "64942 KB"
 addr = ["https://drive.google.com/file/d/1iCb5cp4VOjMZYkRdTcGhImQDn44Ictbv/view?usp=drive_link"]
 genre = "Hip-Hop Dumbass TV"
-impr = "27"
-total = "29476.98"
-total_n = "25857"
-median = "976"
-avg = "957.66"
+impr = "28"
+total = "30559.98"
+total_n = "26807"
+median = "973"
+avg = "957.39"
 regist = "2026/10/01 23:12"
-update = "2026/11/24 14:26"
+update = "2026/11/29 23:58"
 
 [[entries]]
 no = "90"
@@ -1717,13 +1722,13 @@ title = "H Y P E R L O V E"
 size = "57060 KB"
 addr = ["https://drive.google.com/file/d/1JU4hD_cgTGIOTpFRGjFhWTNrC0e7TCaC/view?usp=drive_link"]
 genre = "ACID HOUSE"
-impr = "26"
-total = "26996.34"
-total_n = "23681"
-median = "952.5"
-avg = "910.8"
+impr = "27"
+total = "28136.34"
+total_n = "24681"
+median = "955"
+avg = "914.11"
 regist = "2026/10/01 23:12"
-update = "2026/11/28 09:14"
+update = "2026/11/30 01:23"
 
 [[entries]]
 no = "94"
@@ -1788,13 +1793,13 @@ title = "“AMBER” the hollow one"
 size = "270848 KB"
 addr = ["https://drive.google.com/file/d/1X5juYWRmxZBFOcs-A52W9G1NaCUPu7Lv/view?usp=drive_link"]
 genre = "Artcore"
-impr = "30"
-total = "32633.64"
-total_n = "27892"
+impr = "31"
+total = "33803.64"
+total_n = "28892"
 median = "940"
-avg = "929.73"
+avg = "932"
 regist = "2026/10/01 23:13"
-update = "2026/11/28 16:15"
+update = "2026/11/30 00:49"
 
 [[entries]]
 no = "98"
@@ -1823,13 +1828,13 @@ addr = [
     "https://drive.google.com/file/d/127574FCY3sRvgl_BXsxRsAg7i5y2AA3O/view?usp=sharing",
 ]
 genre = "INSTRUMENTAL TRANCE"
-impr = "34"
-total = "37924.38"
-total_n = "32414"
-median = "966.5"
-avg = "953.35"
+impr = "35"
+total = "39070.98"
+total_n = "33394"
+median = "968"
+avg = "954.11"
 regist = "2026/10/01 23:13"
-update = "2026/11/29 14:36"
+update = "2026/11/29 22:17"
 
 [[entries]]
 no = "100"
@@ -1977,13 +1982,13 @@ addr = [
     "https://drive.google.com/uc?export=download&id=1NLOVVpuNlxMX6wDyvF0-Ru4dkS5OhJsc",
 ]
 genre = "GOTHIC MYTHOS"
-impr = "34"
-total = "58894.2"
-total_n = "32719"
-median = "972.5"
-avg = "962.32"
+impr = "35"
+total = "60658.2"
+total_n = "33699"
+median = "975"
+avg = "962.82"
 regist = "2026/10/01 23:14"
-update = "2026/11/27 21:55"
+update = "2026/11/29 21:58"
 
 [[entries]]
 no = "108"
@@ -1993,13 +1998,13 @@ title = "Blessing of the sunlight"
 size = "47933 KB"
 addr = ["https://drive.google.com/file/d/1eQiPNwXXh4QImM-ztg1t2P5Ni9Ye0rxR/view?usp=drive_link"]
 genre = "PEACEFUL TRANCE"
-impr = "24"
-total = "37153.6"
-total_n = "23221"
-median = "974.5"
-avg = "967.54"
+impr = "25"
+total = "38673.6"
+total_n = "24171"
+median = "974"
+avg = "966.84"
 regist = "2026/10/01 23:14"
-update = "2026/11/28 20:08"
+update = "2026/11/29 23:39"
 
 [[entries]]
 no = "109"
@@ -2283,13 +2288,13 @@ title = "Fluid"
 size = "41200 KB"
 addr = ["https://drive.google.com/file/d/1a2w8yGIu2QPF2yjMUnCUdsLseeEfMkgM/view?usp=sharing"]
 genre = "melodic dubstep/psy trance"
-impr = "27"
-total = "28140.9"
-total_n = "24685"
-median = "935"
-avg = "914.25"
+impr = "28"
+total = "29166.9"
+total_n = "25585"
+median = "932.5"
+avg = "913.75"
 regist = "2026/10/01 23:32"
-update = "2026/11/28 01:21"
+update = "2026/11/29 23:34"
 
 [[entries]]
 no = "126"
@@ -2384,13 +2389,13 @@ addr = [
     "https://mega.nz/file/V8gXACxA#AqkkWJEs8bnXtH0313_oyOcH7-UZMcYEezr4GmQRoHQ",
 ]
 genre = "Orchestral Neurofunk"
-impr = "16"
-total = "16126.88"
-total_n = "14399"
+impr = "17"
+total = "17246.88"
+total_n = "15399"
 median = "930"
-avg = "899.93"
+avg = "905.82"
 regist = "2026/10/02 00:05"
-update = "2026/11/27 22:04"
+update = "2026/11/30 01:24"
 
 [[entries]]
 no = "132"
@@ -2432,13 +2437,13 @@ title = "Pioneer ~Tribute for Earendel~"
 size = "432318 KB"
 addr = ["https://www.dropbox.com/scl/fi/tbbaiin7bsgbr734l1ygp/Palami-Pioneer-Tribute-for-Earendel.zip?rlkey=xnzamu21qs4qee1topliyr08c&st=fu1mhfdy&dl=0"]
 genre = "Future Core"
-impr = "34"
-total = "37885.6"
-total_n = "32660"
+impr = "35"
+total = "39022.4"
+total_n = "33640"
 median = "990"
-avg = "960.58"
+avg = "961.14"
 regist = "2026/10/02 01:18"
-update = "2026/11/29 16:25"
+update = "2026/11/29 23:57"
 
 [[entries]]
 no = "135"
@@ -2482,13 +2487,13 @@ addr = [
     "https://drive.google.com/file/d/11yys_5A8QBYBrmu-XwDkzITX7EQgSA7g/view?usp=drive_link",
 ]
 genre = "Exomusical Dance / Microtonal Hardstyle"
-impr = "20"
-total = "21762"
-total_n = "18135"
+impr = "21"
+total = "22842"
+total_n = "19035"
 median = "950"
-avg = "906.75"
+avg = "906.42"
 regist = "2026/10/02 01:56"
-update = "2026/11/28 07:18"
+update = "2026/11/29 23:56"
 
 [[entries]]
 no = "137"
@@ -2519,13 +2524,13 @@ addr = [
     "https://pan.baidu.com/s/1CEVkDGTdh38a6ndowdIQjA?pwd=xdhf",
 ]
 genre = "Lofi & riddim"
-impr = "19"
-total = "19448.8"
-total_n = "16912"
+impr = "20"
+total = "19563.8"
+total_n = "17012"
 median = "900"
-avg = "890.1"
+avg = "850.6"
 regist = "2026/10/02 02:02"
-update = "2026/11/28 01:22"
+update = "2026/11/30 02:37"
 
 [[entries]]
 no = "139"
@@ -2535,13 +2540,13 @@ title = "DANCING WITH  Mocha float  TILL SUNRISE"
 size = "50585 KB"
 addr = ["https://www.mediafire.com/file/pxjvc14b3xxbzbw/mocha.zip/file"]
 genre = "PING HOUSE"
-impr = "19"
-total = "20184.84"
-total_n = "17252"
+impr = "20"
+total = "21331.44"
+total_n = "18232"
 median = "930"
-avg = "908"
+avg = "911.6"
 regist = "2026/10/02 02:12"
-update = "2026/11/26 12:03"
+update = "2026/11/30 01:58"
 
 [[entries]]
 no = "140"
@@ -2579,13 +2584,13 @@ addr = [
     "(ogg192kbps / LR2,oraja両対応BGA )",
 ]
 genre = "神楽"
-impr = "39"
-total = "46386.84"
-total_n = "38022"
-median = "997"
-avg = "974.92"
+impr = "40"
+total = "47606.84"
+total_n = "39022"
+median = "997.5"
+avg = "975.55"
 regist = "2026/10/02 08:29"
-update = "2026/11/28 22:30"
+update = "2026/11/30 00:15"
 
 [[entries]]
 no = "142"
@@ -2634,13 +2639,13 @@ title = "Gwasok Ssyndrome"
 size = "15200 KB"
 addr = ["https://drive.google.com/file/d/11OmLV2E5H4JM8YjHxkLeRzKzkIW9x4Uj/view?usp=sharing"]
 genre = "暴走"
-impr = "20"
-total = "20920.8"
-total_n = "18192"
-median = "932.5"
-avg = "909.6"
+impr = "21"
+total = "22070.8"
+total_n = "19192"
+median = "940"
+avg = "913.9"
 regist = "2026/10/02 15:38"
-update = "2026/11/28 23:39"
+update = "2026/11/30 02:31"
 
 [[entries]]
 no = "145"
@@ -2714,13 +2719,13 @@ title = "Serendipity"
 size = "136203 KB"
 addr = ["https://drive.google.com/uc?export=download&id=1EWNP6qrpnh9ids_oxk1-zfIAu4-UNbp8"]
 genre = "She Taught Me"
-impr = "26"
-total = "28012.85"
-total_n = "24359"
+impr = "27"
+total = "29128.35"
+total_n = "25329"
 median = "960"
-avg = "936.88"
+avg = "938.11"
 regist = "2026/10/03 06:31"
-update = "2026/11/28 20:18"
+update = "2026/11/30 02:27"
 
 [[entries]]
 no = "150"
@@ -2878,13 +2883,13 @@ title = "foresTMode"
 size = "78253 KB"
 addr = ["https://drive.google.com/uc?export=download&id=1NlXuVuWKZm2F9DxN2wwl7c3infGaEvzR"]
 genre = "DEEP HOUSE"
-impr = "29"
-total = "32008.86"
-total_n = "27358"
+impr = "31"
+total = "34255.26"
+total_n = "29278"
 median = "965"
-avg = "943.37"
+avg = "944.45"
 regist = "2026/10/04 21:10"
-update = "2026/11/29 14:46"
+update = "2026/11/29 23:37"
 
 [[entries]]
 no = "158"
@@ -3001,13 +3006,13 @@ title = "celestial sphere"
 size = "73000 KB"
 addr = ["https://drive.google.com/file/d/1k0XwXNUIbBuDifYp5qu4BjgtIIuC96E2/view?usp=sharing"]
 genre = "J-TRANCE POP"
-impr = "19"
-total = "20748.92"
-total_n = "17887"
+impr = "20"
+total = "21792.92"
+total_n = "18787"
 median = "960"
-avg = "941.42"
+avg = "939.35"
 regist = "2026/10/06 22:14"
-update = "2026/11/29 14:47"
+update = "2026/11/29 23:03"
 
 [[entries]]
 no = "164"
@@ -3054,13 +3059,13 @@ title = "Last song"
 size = "66883 KB"
 addr = ["https://drive.google.com/file/d/1SPQLRRnm6qQSmERHmrMUtjlRJg1qfO46/view?usp=sharing"]
 genre = "MELLOW"
-impr = "23"
-total = "25500.66"
-total_n = "22369"
+impr = "25"
+total = "27769.26"
+total_n = "24359"
 median = "990"
-avg = "972.56"
+avg = "974.36"
 regist = "2026/10/07 23:29"
-update = "2026/11/29 14:48"
+update = "2026/11/30 00:00"
 
 [[entries]]
 no = "167"
@@ -3093,13 +3098,13 @@ addr = [
     "https://drive.google.com/file/d/1fBSxHu987NpkpVREdvPUZ4u26r9BGwK8/view?usp=drive_link",
 ]
 genre = "ACID FUSION"
-impr = "22"
-total = "21110.1"
-total_n = "19191"
-median = "932.5"
-avg = "872.31"
+impr = "23"
+total = "22045.1"
+total_n = "20041"
+median = "920"
+avg = "871.34"
 regist = "2026/10/08 01:19"
-update = "2026/11/28 07:20"
+update = "2026/11/29 22:56"
 
 [[entries]]
 no = "169"
@@ -3127,8 +3132,18 @@ no = "170"
 name = "Ju_E"
 team = "銀杏の下で"
 title = "Toy Magica"
-size = "45090 KB"
-addr = ["https://drive.google.com/file/d/1GRbbxBhB1ALkcJc2_r6NV1bTnelkg23E/view"]
+size = "60204 KB"
+addr = [
+    "[2026-11-29]",
+    "BGA가 추가되었습니다. 번거롭더라도 다시 다운로드해주세요.",
+    "BGA has been added. Please download it again.",
+    "BGAが追加されました。お手数ですが、再度ダウンロードをお願いします。",
+    "我已经添加了BGA文件，请重新下载。",
+    "https://drive.google.com/file/d/1GRbbxBhB1ALkcJc2_r6NV1bTnelkg23E/view",
+    "(ogg + MP4 BGA)",
+    "https://drive.google.com/file/d/1MNBmgI9Sm-XgM6ejkyPWOCZi6PeEust-/view",
+    "(WMV BGA file only)",
+]
 genre = "Toytronica"
 impr = "22"
 total = "24278.8"
@@ -3136,7 +3151,7 @@ total_n = "20930"
 median = "964"
 avg = "951.36"
 regist = "2026/10/08 11:02"
-update = "2026/11/29 14:50"
+update = "2026/11/29 22:07"
 
 [[entries]]
 no = "171"
@@ -3223,13 +3238,13 @@ title = "BipoluX"
 size = "39723 KB"
 addr = ["https://drive.usercontent.google.com/download?id=1KiRmGNJz9ugrDkfFL0Q4LvceDpLnm8r7&export=download&authuser=0"]
 genre = "Psytrance × Hardstyle"
-impr = "37"
-total = "40754.84"
-total_n = "34538"
+impr = "38"
+total = "41899.44"
+total_n = "35508"
 median = "950"
-avg = "933.45"
+avg = "934.42"
 regist = "2026/10/08 22:39"
-update = "2026/11/29 14:51"
+update = "2026/11/29 21:54"
 
 [[entries]]
 no = "176"
@@ -3447,13 +3462,13 @@ title = "in the fading light"
 size = "44078 KB"
 addr = ["https://drive.google.com/file/d/1dHnE19F42zNQFS8m4VQt9-Bk0qF_F8O0/view?usp=sharing"]
 genre = "LIQUID DRUM'N'BASS"
-impr = "34"
-total = "38181.78"
-total_n = "32634"
-median = "977.5"
-avg = "959.82"
+impr = "37"
+total = "41574.78"
+total_n = "35534"
+median = "978"
+avg = "960.37"
 regist = "2026/10/09 18:58"
-update = "2026/11/29 14:55"
+update = "2026/11/29 23:49"
 
 [[entries]]
 no = "187"
@@ -3630,13 +3645,13 @@ title = "Time Immemorial"
 size = "57893 KB"
 addr = ["https://drive.google.com/file/d/1lPbEOkDB3kfW00sk2Iye7FD16mlP-vA6/view?usp=sharing"]
 genre = "TIMELESS WALTZ"
-impr = "18"
-total = "27565.2"
-total_n = "15314"
-median = "887.5"
-avg = "850.77"
+impr = "19"
+total = "28285.2"
+total_n = "15714"
+median = "880"
+avg = "827.05"
 regist = "2026/10/11 03:43"
-update = "2026/11/29 16:58"
+update = "2026/11/30 02:17"
 
 [[entries]]
 no = "198"
@@ -3646,13 +3661,13 @@ title = "Arcane_Type4(feat.翎婉)"
 size = "103274 KB"
 addr = ["https://drive.google.com/file/d/1E2ymIqG7yRWwM2wVebaBvDGRfxoECB9l"]
 genre = "Drumstep"
-impr = "24"
-total = "26184.6"
-total_n = "22380"
-median = "960"
-avg = "932.5"
+impr = "25"
+total = "27237.6"
+total_n = "23280"
+median = "955"
+avg = "931.2"
 regist = "2026/10/11 04:05"
-update = "2026/11/29 17:06"
+update = "2026/11/29 22:53"
 
 [[entries]]
 no = "199"
@@ -3690,13 +3705,13 @@ title = "Bridge Light 18:42"
 size = "101816 KB"
 addr = ["https://www.dropbox.com/scl/fi/477jgploswz7yxbmzs0oq/Regats_and-Bridge-Light-1842.zip?rlkey=x8oehz9od3uo52x0l1mqv8doh&st=ho5q575w&dl=1"]
 genre = "Melodic Progressive House"
-impr = "21"
-total = "23139.68"
-total_n = "19948"
+impr = "22"
+total = "24288.08"
+total_n = "20938"
 median = "975"
-avg = "949.9"
+avg = "951.72"
 regist = "2026/10/11 21:00"
-update = "2026/11/29 17:12"
+update = "2026/11/29 23:42"
 
 [[entries]]
 no = "201"
@@ -3811,13 +3826,13 @@ addr = [
     "https://bms.donbra-co.ltd/blob/bof2026/%5BDONBRA_CO.LTD%5Djellyfish_time_mpeg_ver1.0.7.zip",
 ]
 genre = "Paralyzed time"
-impr = "28"
-total = "31357.17"
-total_n = "26801"
-median = "982"
-avg = "957.17"
+impr = "29"
+total = "32527.17"
+total_n = "27801"
+median = "984"
+avg = "958.65"
 regist = "2026/10/12 00:52"
-update = "2026/11/29 17:54"
+update = "2026/11/30 00:14"
 
 [[entries]]
 no = "207"
@@ -3851,13 +3866,13 @@ addr = [
     "https://bms.donbra-co.ltd/blob/bof2026/%5BDONBRA_CO.LTD%5Dnox_mpeg_ver1.0.1.zip",
 ]
 genre = "Drum'n'Bass"
-impr = "19"
-total = "19583.12"
-total_n = "16882"
-median = "917"
-avg = "888.52"
+impr = "20"
+total = "20511.12"
+total_n = "17682"
+median = "913.5"
+avg = "884.1"
 regist = "2026/10/12 01:03"
-update = "2026/11/28 01:32"
+update = "2026/11/29 18:07"
 
 [[entries]]
 no = "209"
@@ -3867,13 +3882,13 @@ title = "デキゴコロ"
 size = "10811 KB"
 addr = ["https://9domu46i.com/BMS/DOM51_dekigokoro.zip"]
 genre = "__________"
-impr = "35"
-total = "38757.92"
-total_n = "33412"
-median = "973"
-avg = "954.62"
+impr = "37"
+total = "40950.32"
+total_n = "35302"
+median = "970"
+avg = "954.1"
 regist = "2026/10/12 14:24"
-update = "2026/11/28 20:07"
+update = "2026/11/29 21:40"
 
 [[entries]]
 no = "210"
@@ -3888,13 +3903,13 @@ addr = [
     "https://drive.google.com/uc?export=download&id=1mOFUHMAJTyPfrQweAL5quiXhgS08Fxvj",
 ]
 genre = "Annihilation / Metal"
-impr = "29"
-total = "49865.4"
-total_n = "27703"
+impr = "31"
+total = "53267.4"
+total_n = "29593"
 median = "970"
-avg = "955.27"
+avg = "954.61"
 regist = "2026/10/12 15:47"
-update = "2026/11/29 15:01"
+update = "2026/11/30 00:37"
 
 [[entries]]
 no = "211"
@@ -3904,13 +3919,13 @@ title = "priere"
 size = "50218 KB"
 addr = ["https://drive.google.com/file/d/1G2BzSAzPyysCQoEPhVdqRx9hGftSAxE3/view?usp=sharing"]
 genre = "Electropop"
-impr = "23"
-total = "25568.01"
-total_n = "21853"
+impr = "24"
+total = "26738.01"
+total_n = "22853"
 median = "965"
-avg = "950.13"
+avg = "952.2"
 regist = "2026/10/12 16:42"
-update = "2026/11/29 15:02"
+update = "2026/11/29 18:26"
 
 [[entries]]
 no = "212"
@@ -3920,13 +3935,13 @@ title = "The seventh executioner"
 size = "29065 KB"
 addr = ["https://drive.google.com/file/d/1qO05Q6UM81sLdEwsmYRE4bxYwE8hKScC/view?usp=sharing"]
 genre = "Hardcore"
-impr = "14"
-total = "14968.2"
-total_n = "13130"
-median = "962.5"
-avg = "937.85"
+impr = "15"
+total = "16051.2"
+total_n = "14080"
+median = "950"
+avg = "938.66"
 regist = "2026/10/12 16:42"
-update = "2026/11/26 23:35"
+update = "2026/11/29 18:34"
 
 [[entries]]
 no = "213"
@@ -3936,13 +3951,13 @@ title = "Re-esperanza"
 size = "61731 KB"
 addr = ["https://drive.google.com/file/d/1liFuPsBPmaH_gVw_oWq5_it5bH3V6I9Z/view?usp=sharing"]
 genre = "True Story"
-impr = "21"
-total = "22740.1"
-total_n = "19774"
-median = "940"
-avg = "941.61"
+impr = "22"
+total = "23890.1"
+total_n = "20774"
+median = "944.5"
+avg = "944.27"
 regist = "2026/10/12 16:42"
-update = "2026/11/29 15:03"
+update = "2026/11/29 18:40"
 
 [[entries]]
 no = "214"
@@ -3952,13 +3967,13 @@ title = "Ouranos"
 size = "21409 KB"
 addr = ["https://drive.google.com/file/d/1IwJzj-dwT3dg4ydRPOJexT2q6misEfkq/view?usp=sharing"]
 genre = "TECHNO"
-impr = "15"
-total = "16041.87"
-total_n = "13711"
-median = "910"
-avg = "914.06"
+impr = "16"
+total = "17211.87"
+total_n = "14711"
+median = "927.5"
+avg = "919.43"
 regist = "2026/10/12 16:42"
-update = "2026/11/23 21:48"
+update = "2026/11/29 18:46"
 
 [[entries]]
 no = "215"
@@ -3968,13 +3983,13 @@ title = "Ukishima Enrai"
 size = "36064 KB"
 addr = ["https://www.dropbox.com/scl/fi/eod56wchnp0ft8ln76dj1/RykSeb-UkishimaEnrai.zip?rlkey=vhk7ff2kvixp6g7iaa63dmwvv&st=z8q666cy&dl=1"]
 genre = "Downtempo"
-impr = "24"
-total = "26931.06"
-total_n = "23018"
-median = "973.5"
-avg = "959.08"
+impr = "25"
+total = "28101.06"
+total_n = "24018"
+median = "975"
+avg = "960.72"
 regist = "2026/10/12 17:09"
-update = "2026/11/28 22:47"
+update = "2026/11/29 18:53"
 
 [[entries]]
 no = "216"
@@ -3984,13 +3999,13 @@ title = "未解決抒情歌"
 size = "35000 KB"
 addr = ["https://drive.google.com/drive/folders/1Hcy1oWdpkb4MzL9405YcKwM8qcNvPAD7?usp=sharing"]
 genre = "Showa Hyper Kayou"
-impr = "20"
-total = "21767.16"
-total_n = "19094"
-median = "964"
-avg = "954.7"
+impr = "23"
+total = "25152.96"
+total_n = "22064"
+median = "970"
+avg = "959.3"
 regist = "2026/10/12 17:20"
-update = "2026/11/29 17:23"
+update = "2026/11/30 00:47"
 
 [[entries]]
 no = "217"
@@ -4000,13 +4015,13 @@ title = "Feel The Love"
 size = "18812 KB"
 addr = ["http://www.teufelstruhe.de/Bof/FeelLove-Minus20.zip"]
 genre = "HOUSE"
-impr = "14"
-total = "15337.53"
-total_n = "13109"
-median = "951"
-avg = "936.35"
+impr = "15"
+total = "16332.03"
+total_n = "13959"
+median = "950"
+avg = "930.6"
 regist = "2026/10/12 18:33"
-update = "2026/11/25 20:46"
+update = "2026/11/29 19:06"
 
 [[entries]]
 no = "218"
@@ -4021,13 +4036,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/cw15839aurc624m5ufqmv/ROyama_eoe_ogg256bmp.zip?rlkey=wkzx4hlqv7e42cn0qunphtiwx&st=5k008xdt&dl=1",
 ]
 genre = "COLOUR CORE"
-impr = "17"
-total = "25473.6"
-total_n = "15921"
+impr = "19"
+total = "28529.6"
+total_n = "17831"
 median = "960"
-avg = "936.52"
+avg = "938.47"
 regist = "2026/10/12 21:03"
-update = "2026/11/28 16:29"
+update = "2026/11/30 01:06"
 
 [[entries]]
 no = "219"
@@ -4037,13 +4052,13 @@ title = "Never Mind"
 size = "94800 KB"
 addr = ["https://drive.google.com/file/d/136ZYWEKBwcSQStTJ2zgqQtVQWoroIZ7Y/view"]
 genre = "Classic Trance"
-impr = "17"
-total = "18992.68"
-total_n = "16373"
-median = "976"
-avg = "963.11"
+impr = "18"
+total = "20036.68"
+total_n = "17273"
+median = "975.5"
+avg = "959.61"
 regist = "2026/10/13 03:16"
-update = "2026/11/29 12:12"
+update = "2026/11/29 19:20"
 
 [[entries]]
 no = "220"
@@ -4053,13 +4068,13 @@ title = "Yonder Moon Flyer #262"
 size = "74000 KB"
 addr = ["https://drive.google.com/file/d/1papoAwwjdKgY9EFs0iJKiqJL8oSysOeg/view?usp=drive_link"]
 genre = "Dual Moon"
-impr = "19"
-total = "21123.18"
-total_n = "18054"
+impr = "20"
+total = "22293.18"
+total_n = "19054"
 median = "980"
-avg = "950.21"
+avg = "952.7"
 regist = "2026/10/13 14:25"
-update = "2026/11/29 15:04"
+update = "2026/11/29 19:27"
 
 [[entries]]
 no = "221"
@@ -4074,13 +4089,13 @@ addr = [
     "https://mega.nz/file/XupnkLTY#jgma5ufYbJg2DVVy-9ebEx3DcUtoEbEE8X_lh1iwpQE",
 ]
 genre = "hard-speed-trance"
-impr = "11"
-total = "10561.8"
-total_n = "9105"
-median = "890"
-avg = "827.72"
+impr = "12"
+total = "11025.8"
+total_n = "9505"
+median = "857.5"
+avg = "792.08"
 regist = "2026/10/13 20:50"
-update = "2026/11/24 22:30"
+update = "2026/11/29 19:35"
 
 [[entries]]
 no = "222"
@@ -4095,13 +4110,13 @@ addr = [
     "https://drive.google.com/drive/folders/1qMGSE2V7FkH4PdDWrSWoGV6zis8jLw7F?usp=sharing",
 ]
 genre = "Rainy Day 2"
-impr = "13"
-total = "13721.8"
-total_n = "11932"
-median = "960"
-avg = "917.84"
+impr = "14"
+total = "14871.8"
+total_n = "12932"
+median = "967.5"
+avg = "923.71"
 regist = "2026/10/13 22:31"
-update = "2026/11/28 23:43"
+update = "2026/11/29 19:42"
 
 [[entries]]
 no = "223"
@@ -4111,13 +4126,13 @@ title = "XVII - Star // Across The GalaXia"
 size = "94300 KB"
 addr = ["https://mega.nz/file/KlZVXSbY#Rl8FM9XW1xwiiYs001SOCIJdNcC64Hnb75Df3rX5dNo"]
 genre = "Galactic Renaissance"
-impr = "15"
-total = "15618.15"
-total_n = "13581"
-median = "955"
-avg = "905.4"
+impr = "16"
+total = "16653.15"
+total_n = "14481"
+median = "947.5"
+avg = "905.06"
 regist = "2026/10/14 00:04"
-update = "2026/11/24 23:01"
+update = "2026/11/29 19:51"
 
 [[entries]]
 no = "224"
@@ -4133,13 +4148,13 @@ addr = [
     "※どちらにも高画質BGA(mp4)が同梱されています。不要な場合は削除して下さい。",
 ]
 genre = "SUSPENSEFUL"
-impr = "33"
-total = "37333.44"
-total_n = "32184"
-median = "995"
-avg = "975.27"
+impr = "36"
+total = "40790.24"
+total_n = "35164"
+median = "995.5"
+avg = "976.77"
 regist = "2026/10/14 01:31"
-update = "2026/11/29 17:28"
+update = "2026/11/29 23:33"
 
 [[entries]]
 no = "225"
@@ -4157,13 +4172,13 @@ addr = [
     "https://drive.google.com/file/d/1u5VUCXAevsoBF2jZG3_ItY5jHjwYdi0k/view?usp=sharing",
 ]
 genre = "Translation"
-impr = "15"
-total = "15815.95"
-total_n = "13753"
-median = "955"
-avg = "916.86"
+impr = "16"
+total = "16908.45"
+total_n = "14703"
+median = "952.5"
+avg = "918.93"
 regist = "2026/10/14 02:28"
-update = "2026/11/29 12:32"
+update = "2026/11/29 20:03"
 
 [[entries]]
 no = "226"
@@ -4178,13 +4193,13 @@ addr = [
     "https://drive.google.com/file/d/1V_Ln7SfUDm8f2Cr-ksd1VwwHwlBl3mMa/view?usp=sharing",
 ]
 genre = "Kawaii UK"
-impr = "12"
-total = "12330.3"
-total_n = "10722"
-median = "919"
-avg = "893.5"
+impr = "13"
+total = "13365.3"
+total_n = "11622"
+median = "918"
+avg = "894"
 regist = "2026/10/14 03:03"
-update = "2026/11/29 12:31"
+update = "2026/11/29 20:08"
 
 [[entries]]
 no = "227"
@@ -4194,13 +4209,13 @@ title = "AKASHIC DESIRE"
 size = "43000 KB"
 addr = ["https://drive.google.com/file/d/1mlP4GLAw76JoxeSR-PV5BOXLJFOdi2R2/view?usp=sharing"]
 genre = "RECKLESS CROSSOVER"
-impr = "26"
-total = "44854.2"
-total_n = "24919"
-median = "967.5"
-avg = "958.42"
+impr = "27"
+total = "46654.2"
+total_n = "25919"
+median = "970"
+avg = "959.96"
 regist = "2026/10/14 03:14"
-update = "2026/11/29 15:05"
+update = "2026/11/29 20:16"
 
 [[entries]]
 no = "228"
@@ -4210,13 +4225,13 @@ title = "Bleeding Dusk"
 size = "198000 KB"
 addr = ["https://drive.google.com/file/d/1AJ4inlXwDuzASFN3bgc2e6lhJ4Wuxruh/view?usp=sharing"]
 genre = "Hardcore"
-impr = "12"
-total = "15409.6"
-total_n = "9631"
-median = "885"
-avg = "802.58"
+impr = "13"
+total = "16289.6"
+total_n = "10181"
+median = "870"
+avg = "783.15"
 regist = "2026/10/14 21:57"
-update = "2026/11/28 16:24"
+update = "2026/11/29 20:22"
 
 [[entries]]
 no = "229"
@@ -4226,13 +4241,13 @@ title = "Parallel Summer"
 size = "60233 KB"
 addr = ["https://drive.google.com/file/d/1OxDoHNguJleh3Fn17rkXanuMkaQ2JCiK/view?usp=sharing"]
 genre = "Future Chillstep"
-impr = "20"
-total = "22458.76"
-total_n = "19361"
-median = "982"
-avg = "968.05"
+impr = "21"
+total = "23618.76"
+total_n = "20361"
+median = "984"
+avg = "969.57"
 regist = "2026/10/15 00:25"
-update = "2026/11/29 15:05"
+update = "2026/11/29 20:28"
 
 [[entries]]
 no = "230"
@@ -4242,13 +4257,13 @@ title = "・未来の夏の日・ ~Summer Day Future~"
 size = "210000 KB"
 addr = ["https://drive.google.com/file/d/1tXwrJxrvV8iOaJ6rDkBDhS_6bjJyiJwL/view?usp=drive_link"]
 genre = "Eternal"
-impr = "19"
-total = "28040"
-total_n = "17525"
-median = "960"
-avg = "922.36"
+impr = "20"
+total = "29320"
+total_n = "18325"
+median = "955"
+avg = "916.25"
 regist = "2026/10/15 08:28"
-update = "2026/11/29 12:12"
+update = "2026/11/29 20:36"
 
 [[entries]]
 no = "231"
@@ -4258,13 +4273,13 @@ title = "PΓIIVIAΓY"
 size = "132000 KB"
 addr = ["https://drive.google.com/file/d/1AKtl67wHVSjaZiYelkTQ_Q2zFOkmNhsE/view?usp=sharing"]
 genre = "Cho Khaos Pulseflip"
-impr = "28"
-total = "31770.18"
-total_n = "27154"
-median = "986.5"
-avg = "969.78"
+impr = "29"
+total = "32928.48"
+total_n = "28144"
+median = "988"
+avg = "970.48"
 regist = "2026/10/15 09:10"
-update = "2026/11/28 21:34"
+update = "2026/11/29 23:57"
 
 [[entries]]
 no = "232"
@@ -4274,13 +4289,13 @@ title = "Sparkling Memories"
 size = "48428 KB"
 addr = ["https://drive.google.com/file/d/1UbOxe5VJfMoMLxeLtOdY4twuVvX_CvpP/view?usp=drive_link"]
 genre = "Ragtime Core"
-impr = "18"
-total = "27321.6"
-total_n = "17076"
+impr = "20"
+total = "30369.6"
+total_n = "18981"
 median = "971.5"
-avg = "948.66"
+avg = "949.05"
 regist = "2026/10/15 12:12"
-update = "2026/11/28 01:33"
+update = "2026/11/30 02:39"
 
 [[entries]]
 no = "233"
@@ -4390,13 +4405,13 @@ addr = [
     "https://drive.google.com/file/d/1u0v5vqKhOAmQnquyRS-aqGjc0VIoBCaa/view?usp=drive_link",
 ]
 genre = "Shoegaze Chiptune"
-impr = "31"
-total = "54144"
-total_n = "30080"
-median = "982"
-avg = "970.32"
+impr = "32"
+total = "55908"
+total_n = "31060"
+median = "981"
+avg = "970.62"
 regist = "2026/10/15 21:49"
-update = "2026/11/28 23:57"
+update = "2026/11/30 02:14"
 
 [[entries]]
 no = "239"
@@ -4463,13 +4478,13 @@ title = "Neon Satellite"
 size = "69335 KB"
 addr = ["https://drive.google.com/file/d/1Z76hObSWduPI-UIIERjjzq1NHtfsQQf1/view?usp=sharing"]
 genre = "DIGITAL FUNK"
-impr = "20"
-total = "34891.2"
-total_n = "19384"
-median = "987"
-avg = "969.2"
+impr = "22"
+total = "38473.2"
+total_n = "21374"
+median = "990"
+avg = "971.54"
 regist = "2026/10/15 22:44"
-update = "2026/11/29 15:07"
+update = "2026/11/30 00:08"
 
 [[entries]]
 no = "243"
@@ -4519,13 +4534,13 @@ title = "tryTrytryTry"
 size = "69000 KB"
 addr = ["https://drive.google.com/file/d/1O74aHX_UrJstUSRBHJuuYWWo2GdOPXWi/view?usp=sharing"]
 genre = "UK Garage"
-impr = "35"
-total = "61047"
-total_n = "33915"
+impr = "37"
+total = "64647"
+total_n = "35915"
 median = "990"
-avg = "969"
+avg = "970.67"
 regist = "2026/10/15 23:30"
-update = "2026/11/29 17:49"
+update = "2026/11/30 00:11"
 
 [[entries]]
 no = "246"
@@ -4541,7 +4556,7 @@ total_n = "17600"
 median = "957.5"
 avg = "880"
 regist = "2026/10/15 23:37"
-update = "2026/11/29 15:09"
+update = "2026/11/29 18:42"
 
 [[entries]]
 no = "247"
@@ -4599,13 +4614,13 @@ title = "A Summer That Never Was"
 size = "100921 KB"
 addr = ["https://drive.google.com/file/d/16jlMjoCVOmTyOQ18dgYnTGIImExlf3Xv/view?usp=sharing"]
 genre = "Emotional Expression"
-impr = "19"
-total = "32241.6"
-total_n = "17912"
-median = "980"
-avg = "942.73"
+impr = "20"
+total = "33951.6"
+total_n = "18862"
+median = "977.5"
+avg = "943.1"
 regist = "2026/10/15 23:44"
-update = "2026/11/29 15:10"
+update = "2026/11/29 23:37"
 
 [[entries]]
 no = "251"
@@ -4659,13 +4674,13 @@ addr = [
     "https://drive.google.com/file/d/1OFwA4sC7aakZlAWWMYyawadb0FatYsTm/view?usp=sharing",
 ]
 genre = "Hyper Attention"
-impr = "48"
-total = "75158.4"
-total_n = "46974"
+impr = "52"
+total = "81126.4"
+total_n = "50704"
 median = "995"
-avg = "978.62"
+avg = "975.07"
 regist = "2026/10/15 23:59"
-update = "2026/11/29 15:11"
+update = "2026/11/30 00:05"
 
 [[entries]]
 no = "254"
@@ -5014,13 +5029,13 @@ title = "My Song 67"
 size = "97809 KB"
 addr = ["https://drive.google.com/file/d/1OQijBA38ttqNmPVvYEFtD8JGX3BsmKKp/view?usp=sharing"]
 genre = "Dariacore"
-impr = "16"
-total = "17786.34"
-total_n = "15202"
-median = "971.5"
-avg = "950.12"
+impr = "17"
+total = "18921.24"
+total_n = "16172"
+median = "970"
+avg = "951.29"
 regist = "2026/10/16 21:47"
-update = "2026/11/28 17:01"
+update = "2026/11/30 02:23"
 
 [[entries]]
 no = "274"
@@ -5039,13 +5054,13 @@ addr = [
     "https://mega.nz/file/N5QiBbrS#CErPlVplEbtF7C98NjzUzZWCPrhTq2rqBbQUPo0p4VQ",
 ]
 genre = "Misdirection"
-impr = "23"
-total = "39279.6"
-total_n = "21822"
-median = "975"
-avg = "948.78"
+impr = "24"
+total = "41079.6"
+total_n = "22822"
+median = "980"
+avg = "950.91"
 regist = "2026/10/16 22:38"
-update = "2026/11/26 22:31"
+update = "2026/11/30 01:20"
 
 [[entries]]
 no = "275"
@@ -5128,13 +5143,13 @@ addr = [
     "https://drive.google.com/file/d/1E2CCGxliZil9mm0_CSbXu3lQWHXGkK6k/view?usp=sharing",
 ]
 genre = "DRUM & BASS"
-impr = "19"
-total = "20855.25"
-total_n = "18135"
+impr = "20"
+total = "21947.75"
+total_n = "19085"
 median = "970"
-avg = "954.47"
+avg = "954.25"
 regist = "2026/10/17 12:56"
-update = "2026/11/29 16:33"
+update = "2026/11/29 23:50"
 
 [[entries]]
 no = "280"
@@ -5277,13 +5292,13 @@ addr = [
     "https://drive.google.com/file/d/1c5OO_udH9brd_DyJkAAkbR65uJzgXmqT/view?usp=sharing",
 ]
 genre = "PIANO CORE"
-impr = "19"
-total = "21453.12"
-total_n = "18336"
+impr = "20"
+total = "22588.02"
+total_n = "19306"
 median = "970"
-avg = "965.05"
+avg = "965.3"
 regist = "2026/10/17 19:45"
-update = "2026/11/29 12:15"
+update = "2026/11/30 00:42"
 
 [[entries]]
 no = "288"
@@ -5316,13 +5331,13 @@ addr = [
     "//beatoraja用に高画質BGA(mp4)を同梱しています。お好きな方をお選びください！",
 ]
 genre = "Happy Hardcore"
-impr = "52"
-total = "81851.2"
-total_n = "51157"
-median = "991.5"
-avg = "983.78"
+impr = "55"
+total = "86635.2"
+total_n = "54147"
+median = "993"
+avg = "984.49"
 regist = "2026/10/17 19:55"
-update = "2026/11/29 15:55"
+update = "2026/11/30 00:48"
 
 [[entries]]
 no = "290"
@@ -5502,13 +5517,13 @@ title = "胎盤のコラール"
 size = "140020 KB"
 addr = ["https://drive.google.com/file/d/1T2jv6ktHUYX78p2dGHXTmjJHbE_2gMfB/view?usp=drive_link"]
 genre = "-"
-impr = "34"
-total = "36544.98"
-total_n = "32057"
-median = "989.5"
-avg = "942.85"
+impr = "35"
+total = "37673.58"
+total_n = "33047"
+median = "990"
+avg = "944.2"
 regist = "2026/10/18 16:36"
-update = "2026/11/28 20:07"
+update = "2026/11/29 21:45"
 
 [[entries]]
 no = "301"
@@ -5518,13 +5533,13 @@ title = "Ghost"
 size = "107201 KB"
 addr = ["https://drive.google.com/file/d/1cMVY1hv9AFUe2k6Fj32fEWcourvrMr3V/view?usp=drive_link"]
 genre = "Acid Jazz"
-impr = "45"
-total = "79003.8"
-total_n = "43891"
+impr = "47"
+total = "82549.8"
+total_n = "45861"
 median = "997"
-avg = "975.35"
+avg = "975.76"
 regist = "2026/10/18 16:39"
-update = "2026/11/28 20:08"
+update = "2026/11/29 23:46"
 
 [[entries]]
 no = "302"
@@ -5604,13 +5619,13 @@ addr = [
     "https://drive.google.com/file/d/1ecfcGPkz-C0prtWUSB0FOVr1AcVf4nlL/view?usp=sharing",
 ]
 genre = "kiffcore"
-impr = "21"
-total = "22987.35"
-total_n = "19989"
-median = "972"
-avg = "951.85"
+impr = "22"
+total = "24137.35"
+total_n = "20989"
+median = "976"
+avg = "954.04"
 regist = "2026/10/18 18:21"
-update = "2026/11/24 23:03"
+update = "2026/11/30 01:19"
 
 [[entries]]
 no = "307"
@@ -5636,13 +5651,13 @@ title = "metroAngel"
 size = "86800 KB"
 addr = ["https://drive.google.com/file/d/1Y-LZ_b6oBPG4fsgIPOylXSHnX40624P4/view?usp=sharing"]
 genre = "Kinetics"
-impr = "21"
-total = "32540.8"
-total_n = "20338"
-median = "975"
-avg = "968.47"
+impr = "22"
+total = "34140.8"
+total_n = "21338"
+median = "977.5"
+avg = "969.9"
 regist = "2026/10/18 19:15"
-update = "2026/11/29 15:22"
+update = "2026/11/29 23:56"
 
 [[entries]]
 no = "309"
@@ -5675,13 +5690,13 @@ addr = [
     "https://drive.google.com/file/d/1rUE-JVoyo4h6dqBYcmLZA25IBqt9P05o/view?usp=drive_link",
 ]
 genre = "TETO-TECH"
-impr = "32"
-total = "35452.17"
-total_n = "30301"
-median = "970"
-avg = "946.9"
+impr = "34"
+total = "37768.77"
+total_n = "32281"
+median = "971.5"
+avg = "949.44"
 regist = "2026/10/18 20:22"
-update = "2026/11/29 15:22"
+update = "2026/11/30 00:21"
 
 [[entries]]
 no = "311"
@@ -5867,13 +5882,13 @@ addr = [
     "(WMV BGA)",
 ]
 genre = "MacGuffin"
-impr = "13"
-total = "13952.95"
-total_n = "12133"
-median = "975"
-avg = "933.3"
+impr = "14"
+total = "14872.95"
+total_n = "12933"
+median = "967"
+avg = "923.78"
 regist = "2026/10/19 01:13"
-update = "2026/11/28 21:19"
+update = "2026/11/30 01:44"
 
 [[entries]]
 no = "322"
@@ -5993,13 +6008,13 @@ addr = [
     "https://drive.google.com/file/d/1WIZu6g6dT5jPbthwGJf0kEvuB-9mkNpm/view?usp=sharing",
 ]
 genre = "ARTCORE"
-impr = "17"
-total = "18638.88"
-total_n = "16068"
-median = "984"
-avg = "945.17"
+impr = "18"
+total = "19682.88"
+total_n = "16968"
+median = "972"
+avg = "942.66"
 regist = "2026/10/19 02:53"
-update = "2026/11/29 15:27"
+update = "2026/11/29 23:17"
 
 [[entries]]
 no = "329"
@@ -6421,13 +6436,13 @@ title = "僕と君と、天気雨"
 size = "237875 KB"
 addr = ["https://drive.google.com/file/d/13R0uc0d_tGnWjvnI3MeT263R-ilXzUUA/view?usp=sharing"]
 genre = "レイニーポップ"
-impr = "27"
-total = "41875.2"
-total_n = "26172"
+impr = "29"
+total = "44995.2"
+total_n = "28122"
 median = "990"
-avg = "969.33"
+avg = "969.72"
 regist = "2026/10/19 14:52"
-update = "2026/11/28 22:21"
+update = "2026/11/30 02:25"
 
 [[entries]]
 no = "353"
@@ -6574,13 +6589,13 @@ title = "万事急須"
 size = "1034000 KB"
 addr = ["https://drive.google.com/file/d/16i-K37JHfpgertVfPpNkFqPT9m5y923s/view?usp=sharing"]
 genre = "雅 -miyabi-"
-impr = "21"
-total = "31504"
-total_n = "19690"
+impr = "22"
+total = "32976"
+total_n = "20610"
 median = "940"
-avg = "937.61"
+avg = "936.81"
 regist = "2026/10/19 16:16"
-update = "2026/11/28 16:20"
+update = "2026/11/30 02:29"
 
 [[entries]]
 no = "361"
@@ -6627,13 +6642,13 @@ title = "Colored"
 size = "140000 KB"
 addr = ["https://www.dropbox.com/scl/fi/t2oezikjb26hl6mr3uokb/darkvirus-Colored.zip?rlkey=doomwun246dmtip2p88x3ektn&dl=0"]
 genre = "Technobeats"
-impr = "32"
-total = "35280.85"
-total_n = "30679"
+impr = "33"
+total = "36315.85"
+total_n = "31579"
 median = "980"
-avg = "958.71"
+avg = "956.93"
 regist = "2026/10/19 17:14"
-update = "2026/11/28 20:08"
+update = "2026/11/29 23:43"
 
 [[entries]]
 no = "364"
@@ -6648,13 +6663,13 @@ addr = [
     "https://drive.google.com/file/d/1omVfJKXH6h8NOKLgBcWI1ntcoUS-xcEQ/view?usp=drive_link",
 ]
 genre = "ASSEMBLAGE"
-impr = "38"
-total = "41791"
-total_n = "36340"
+impr = "39"
+total = "42826"
+total_n = "37240"
 median = "980"
-avg = "956.31"
+avg = "954.87"
 regist = "2026/10/19 17:14"
-update = "2026/11/28 20:07"
+update = "2026/11/29 23:20"
 
 [[entries]]
 no = "365"
@@ -6728,13 +6743,13 @@ title = "Arrival of the Other"
 size = "87500 KB"
 addr = ["https://drive.google.com/file/d/17xynqgBJS5k1d_AErga3kv5XpqIl1Jqx/view?usp=sharing"]
 genre = "Irreversible Throne"
-impr = "33"
-total = "35718.48"
-total_n = "31332"
-median = "985"
-avg = "949.45"
+impr = "34"
+total = "36516.48"
+total_n = "32032"
+median = "982.5"
+avg = "942.11"
 regist = "2026/10/19 19:11"
-update = "2026/11/29 15:30"
+update = "2026/11/29 18:47"
 
 [[entries]]
 no = "370"
@@ -6893,13 +6908,13 @@ addr = [
     "https://drive.google.com/file/d/1m4f1QU0JIb_8WJrC4efTE8tAj6_1n-lg/view?usp=sharing",
 ]
 genre = "DubStep"
-impr = "12"
-total = "13014.55"
-total_n = "11317"
-median = "965"
-avg = "943.08"
+impr = "13"
+total = "13894.3"
+total_n = "12082"
+median = "960"
+avg = "929.38"
 regist = "2026/10/19 20:21"
-update = "2026/11/28 13:38"
+update = "2026/11/30 01:35"
 
 [[entries]]
 no = "379"
@@ -6999,13 +7014,13 @@ addr = [
     "https://drive.google.com/file/d/1VzG8VLQ1cQ-yByqORqL9CCxlZix1Igvq/view?usp=drive_link",
 ]
 genre = "Pandemixia"
-impr = "35"
-total = "39078.15"
-total_n = "33981"
-median = "988"
-avg = "970.88"
+impr = "38"
+total = "42355.65"
+total_n = "36831"
+median = "989"
+avg = "969.23"
 regist = "2026/10/19 20:57"
-update = "2026/11/28 21:42"
+update = "2026/11/30 00:09"
 
 [[entries]]
 no = "385"
@@ -7054,13 +7069,13 @@ addr = [
     "https://drive.google.com/file/d/1EcsYCsCkWqzWvCgf7gaLKalcw4UUYmTh/view?usp=sharing",
 ]
 genre = "Frenchcore"
-impr = "22"
-total = "24109.44"
-total_n = "20784"
-median = "975"
-avg = "944.72"
+impr = "23"
+total = "25269.44"
+total_n = "21784"
+median = "980"
+avg = "947.13"
 regist = "2026/10/19 21:13"
-update = "2026/11/29 17:33"
+update = "2026/11/30 00:04"
 
 [[entries]]
 no = "388"
@@ -7102,13 +7117,13 @@ title = "0×塔"
 size = "155700 KB"
 addr = ["https://drive.google.com/file/d/19b5IIEsEnTY59Sw96nmOR52WvA0BKIFg/view?usp=drive_link"]
 genre = "root"
-impr = "43"
-total = "48459.85"
-total_n = "42139"
-median = "997"
-avg = "979.97"
+impr = "46"
+total = "51495.85"
+total_n = "44779"
+median = "995"
+avg = "973.45"
 regist = "2026/10/19 21:31"
-update = "2026/11/29 15:34"
+update = "2026/11/29 23:30"
 
 [[entries]]
 no = "391"
@@ -7277,13 +7292,13 @@ title = "Flowing Scent"
 size = "63035 KB"
 addr = ["https://drive.google.com/file/d/1Mcs6Zrnetb3PpFRiRNYSCFsmfZI0NQ_y/view?usp=sharing"]
 genre = "Flowgressive House"
-impr = "21"
-total = "22762.38"
-total_n = "19967"
-median = "970"
-avg = "950.8"
+impr = "22"
+total = "23902.38"
+total_n = "20967"
+median = "972.5"
+avg = "953.04"
 regist = "2026/10/19 21:54"
-update = "2026/11/28 13:53"
+update = "2026/11/30 00:36"
 
 [[entries]]
 no = "401"
@@ -7309,13 +7324,13 @@ title = "Gilded Savanna's Hour"
 size = "249142 KB"
 addr = ["https://drive.google.com/file/d/1DdtZ2TBVeeD2Sb-u1mn5JoiRBYhXSTnf/view?usp=drive_link"]
 genre = "African folk"
-impr = "13"
-total = "13807.68"
-total_n = "12112"
-median = "965"
-avg = "931.69"
+impr = "14"
+total = "14856.48"
+total_n = "13032"
+median = "957.5"
+avg = "930.85"
 regist = "2026/10/19 22:01"
-update = "2026/11/28 13:54"
+update = "2026/11/30 01:52"
 
 [[entries]]
 no = "403"
@@ -7389,13 +7404,13 @@ title = "Kill Dream With Your Killer Tune"
 size = "174747 KB"
 addr = ["https://drive.google.com/file/d/16UI4zaRW8Y1RQ8vbWFHRbp8kJqsFJJ00/view?usp=drive_link"]
 genre = "Drum'n'Bass"
-impr = "17"
-total = "29590.2"
-total_n = "16439"
+impr = "19"
+total = "33118.2"
+total_n = "18399"
 median = "985"
-avg = "967"
+avg = "968.36"
 regist = "2026/10/19 22:05"
-update = "2026/11/28 21:57"
+update = "2026/11/29 23:53"
 
 [[entries]]
 no = "408"
@@ -7471,13 +7486,13 @@ addr = [
     "https://drive.google.com/file/d/1bpTzPej7jopxo5P83Du0vHgVU9iO1QGt/view?usp=sharing",
 ]
 genre = "click-er"
-impr = "17"
-total = "18566.04"
-total_n = "16286"
-median = "980"
-avg = "958"
+impr = "18"
+total = "19706.04"
+total_n = "17286"
+median = "982.5"
+avg = "960.33"
 regist = "2026/10/19 22:19"
-update = "2026/11/28 14:01"
+update = "2026/11/30 01:17"
 
 [[entries]]
 no = "412"
@@ -7526,13 +7541,13 @@ addr = [
     "https://drive.google.com/file/d/1gIkuSF-iKVmF9-bbFfMMR3WBuQlp5jaB/view?usp=sharing",
 ]
 genre = "Racing Nu Jazz"
-impr = "23"
-total = "35148.8"
-total_n = "21968"
-median = "985"
-avg = "955.13"
+impr = "24"
+total = "36748.8"
+total_n = "22968"
+median = "986.5"
+avg = "957"
 regist = "2026/10/19 22:31"
-update = "2026/11/28 22:05"
+update = "2026/11/30 00:00"
 
 [[entries]]
 no = "415"
@@ -7542,13 +7557,13 @@ title = "Lost Without You"
 size = "80281 KB"
 addr = ["https://drive.google.com/file/d/1Kdq67b1YRH5S2k7rgfP5x0c2AiXBQ4V2/view?usp=sharing"]
 genre = "VOCALOID"
-impr = "31"
-total = "35308.08"
-total_n = "30438"
-median = "990"
-avg = "981.87"
+impr = "32"
+total = "36468.08"
+total_n = "31438"
+median = "992"
+avg = "982.43"
 regist = "2026/10/19 22:41"
-update = "2026/11/29 15:39"
+update = "2026/11/29 23:35"
 
 [[entries]]
 no = "416"
@@ -7599,13 +7614,13 @@ title = "Delicious Labyrinth"
 size = "49382 KB"
 addr = ["https://drive.google.com/file/d/1bANerQhvbmLuJ6eCC5rZ46F2ww21Zcnk/view?usp=sharing"]
 genre = "Hard Denpa"
-impr = "20"
-total = "22260.42"
-total_n = "19026"
-median = "978.5"
-avg = "951.3"
+impr = "21"
+total = "23430.42"
+total_n = "20026"
+median = "980"
+avg = "953.61"
 regist = "2026/10/19 22:48"
-update = "2026/11/29 15:40"
+update = "2026/11/29 23:45"
 
 [[entries]]
 no = "419"
@@ -7615,13 +7630,13 @@ title = "ELECTROCUTE"
 size = "84000 KB"
 addr = ["https://drive.google.com/file/d/1gLql46mkRMMukP58B3_u5yWr-FsE0rKF/view?usp=sharing"]
 genre = "Schranz"
-impr = "26"
-total = "40475.2"
-total_n = "25297"
-median = "982.5"
-avg = "972.96"
+impr = "27"
+total = "41995.2"
+total_n = "26247"
+median = "980"
+avg = "972.11"
 regist = "2026/10/19 22:50"
-update = "2026/11/28 21:38"
+update = "2026/11/30 00:44"
 
 [[entries]]
 no = "420"
@@ -7636,13 +7651,13 @@ addr = [
     "https://drive.google.com/file/d/1OL8pyhgy6yvZp4dNmM1FXIc4IaoSPNkY/view?usp=sharing",
 ]
 genre = "Jackin' House"
-impr = "17"
-total = "19051.11"
-total_n = "16283"
-median = "979"
-avg = "957.82"
+impr = "18"
+total = "20197.71"
+total_n = "17263"
+median = "979.5"
+avg = "959.05"
 regist = "2026/10/19 22:52"
-update = "2026/11/28 22:18"
+update = "2026/11/29 23:20"
 
 [[entries]]
 no = "421"
@@ -7714,13 +7729,13 @@ addr = [
     "https://drive.google.com/file/d/1KMKdnCXx2nXFqjZ_c-aN4jdEDjMFBpQS/view?usp=sharing",
 ]
 genre = "音ゲーマー耐久試験"
-impr = "44"
-total = "42316.56"
-total_n = "36168"
-median = "860"
-avg = "822"
+impr = "45"
+total = "42784.56"
+total_n = "36568"
+median = "850"
+avg = "812.62"
 regist = "2026/10/19 23:01"
-update = "2026/11/29 17:54"
+update = "2026/11/30 02:25"
 
 [[entries]]
 no = "425"
@@ -7737,13 +7752,13 @@ addr = [
     "[nekomimi_STRaw]explosion_mind_wav.zip",
 ]
 genre = "だいばくはつ"
-impr = "20"
-total = "29142.4"
-total_n = "18214"
+impr = "21"
+total = "30614.4"
+total_n = "19134"
 median = "920"
-avg = "910.7"
+avg = "911.14"
 regist = "2026/10/19 23:04"
-update = "2026/11/29 15:42"
+update = "2026/11/30 02:09"
 
 [[entries]]
 no = "426"
@@ -7790,13 +7805,13 @@ title = "Vegetable Juice So Good !"
 size = "68782 KB"
 addr = ["https://drive.google.com/file/d/1GgHnFzvWJMjarQ3qR61qjcM5_veVR-gc/view?usp=sharing"]
 genre = "Color Zaag"
-impr = "13"
-total = "14546.4"
-total_n = "12540"
-median = "975"
-avg = "964.61"
+impr = "14"
+total = "15474.4"
+total_n = "13340"
+median = "967.5"
+avg = "952.85"
 regist = "2026/10/19 23:07"
-update = "2026/11/28 21:17"
+update = "2026/11/30 02:02"
 
 [[entries]]
 no = "429"
@@ -7863,13 +7878,13 @@ title = "SAPIENS"
 size = "193139 KB"
 addr = ["https://drive.google.com/file/d/1Sc18LUtUkC5JVedw22NGR5xb1xG1CQGy/view?usp=sharing"]
 genre = "HUMAN / GENERATED"
-impr = "19"
-total = "28409.6"
-total_n = "17756"
-median = "955"
-avg = "934.52"
+impr = "20"
+total = "29961.6"
+total_n = "18726"
+median = "960"
+avg = "936.3"
 regist = "2026/10/19 23:26"
-update = "2026/11/29 16:28"
+update = "2026/11/30 00:03"
 
 [[entries]]
 no = "433"
@@ -8020,10 +8035,10 @@ genre = "J-core"
 impr = "0"
 total = "0"
 total_n = "0"
-median = "0"
-avg = "0"
+median = "1000"
+avg = "1000"
 regist = "2026/10/19 23:40"
-update = "2026/11/29 14:29"
+update = "2026/11/29 21:47"
 
 [[entries]]
 no = "441"
@@ -8168,13 +8183,13 @@ addr = [
     "https://drive.google.com/file/d/1wGve6ZYtPVaQyBd65ODMvMKdvftZ8Q-z/view?usp=drive_link",
 ]
 genre = "Look Loop Moon"
-impr = "53"
-total = "82203.2"
-total_n = "51377"
-median = "990"
-avg = "969.37"
+impr = "56"
+total = "86971.2"
+total_n = "54357"
+median = "992.5"
+avg = "970.66"
 regist = "2026/10/19 23:46"
-update = "2026/11/29 15:45"
+update = "2026/11/30 01:21"
 
 [[entries]]
 no = "450"
@@ -8383,13 +8398,13 @@ addr = [
     "https://drive.google.com/file/d/1Z5zKprZ6YlsSsWnXKiO5UAWJxGinZlD1/view?usp=sharing",
 ]
 genre = "HYPERDIMENSION ARCHiVE"
-impr = "24"
-total = "26401.26"
-total_n = "23159"
+impr = "26"
+total = "28624.26"
+total_n = "25109"
 median = "980"
-avg = "964.95"
+avg = "965.73"
 regist = "2026/10/19 23:53"
-update = "2026/11/29 15:48"
+update = "2026/11/30 00:37"
 
 [[entries]]
 no = "461"
@@ -8404,13 +8419,13 @@ addr = [
     "https://drive.google.com/file/d/1kFMVNXlMWuHErPW60AJ4x_SX2-FX7l5s/view?usp=sharing",
 ]
 genre = "hyperspeed twinkle bunnyfusion"
-impr = "19"
-total = "33240.6"
-total_n = "18467"
+impr = "20"
+total = "35040.6"
+total_n = "19467"
 median = "985"
-avg = "971.94"
+avg = "973.35"
 regist = "2026/10/19 23:53"
-update = "2026/11/29 14:58"
+update = "2026/11/29 21:48"
 
 [[entries]]
 no = "462"
@@ -8425,13 +8440,13 @@ addr = [
     "https://drive.google.com/uc?export=download&id=1BH1wcrY4cs6Q318PnV6qZo2ET1DyFEPN",
 ]
 genre = "After World"
-impr = "17"
-total = "20414.12"
-total_n = "16463"
-median = "975"
-avg = "968.41"
+impr = "18"
+total = "21654.12"
+total_n = "17463"
+median = "979"
+avg = "970.16"
 regist = "2026/10/19 23:56"
-update = "2026/11/29 15:03"
+update = "2026/11/29 21:49"
 
 [[entries]]
 no = "463"
@@ -8441,13 +8456,13 @@ title = "Starfall"
 size = "117800 KB"
 addr = ["https://drive.google.com/file/d/1klQQ-sVRxy1WEoTamu1gdCv0V99uJM86/view?usp=sharing"]
 genre = "Lightfall"
-impr = "27"
-total = "45705.6"
-total_n = "25392"
+impr = "30"
+total = "50655.6"
+total_n = "28142"
 median = "985"
-avg = "940.44"
+avg = "938.06"
 regist = "2026/10/19 23:56"
-update = "2026/11/29 15:49"
+update = "2026/11/30 00:39"
 
 [[entries]]
 no = "464"
@@ -8460,13 +8475,13 @@ addr = [
     "https://drive.google.com/file/d/1RVzcdhf_7nXf-Y6otAOu0EG9nRz0aBJh/view",
 ]
 genre = "HYPERPOP"
-impr = "14"
-total = "24166.8"
-total_n = "13426"
-median = "975.5"
-avg = "959"
+impr = "15"
+total = "25966.8"
+total_n = "14426"
+median = "976"
+avg = "961.73"
 regist = "2026/10/19 23:56"
-update = "2026/11/29 15:49"
+update = "2026/11/29 21:51"
 
 [[entries]]
 no = "465"
@@ -8479,13 +8494,13 @@ addr = [
     "https://drive.google.com/file/d/1CyjZtbEEJvs0t1CDj2dgjr9KNNMomdK5/view?usp=sharing",
 ]
 genre = "Dramatical"
-impr = "36"
-total = "40741.52"
-total_n = "35122"
-median = "986.5"
-avg = "975.61"
+impr = "42"
+total = "47388.32"
+total_n = "40852"
+median = "989"
+avg = "972.66"
 regist = "2026/10/19 23:56"
-update = "2026/11/29 15:50"
+update = "2026/11/30 00:43"
 
 [[entries]]
 no = "466"
@@ -8495,13 +8510,13 @@ title = "ExecAtion"
 size = "20111 KB"
 addr = ["https://drive.google.com/file/d/1DKU-_85p5jjj3O62m5KjDa6hO2Fi-AJZ/view?usp=drive_link"]
 genre = "hardcore"
-impr = "12"
-total = "12066.95"
-total_n = "10493"
+impr = "14"
+total = "14113.95"
+total_n = "12273"
 median = "865"
-avg = "874.41"
+avg = "876.64"
 regist = "2026/10/19 23:57"
-update = "2026/11/29 15:09"
+update = "2026/11/30 01:47"
 
 [[entries]]
 no = "467"
@@ -8515,13 +8530,13 @@ addr = [
     "https://drive.google.com/file/d/18_8B0pYd0FiKTGxPgBK0s_M3j94p-n_E/view?usp=sharing",
 ]
 genre = "OVER200 BPM BOSSA NOVA"
-impr = "13"
-total = "14846.18"
-total_n = "12169"
+impr = "14"
+total = "16066.18"
+total_n = "13169"
 median = "950"
-avg = "936.07"
+avg = "940.64"
 regist = "2026/10/19 23:57"
-update = "2026/11/29 15:10"
+update = "2026/11/29 21:53"
 
 [[entries]]
 no = "468"
@@ -8542,7 +8557,7 @@ total_n = "9376"
 median = "946"
 avg = "937.6"
 regist = "2026/10/19 23:57"
-update = "2026/11/29 15:11"
+update = "2026/11/29 21:54"
 
 [[entries]]
 no = "469"
@@ -8558,13 +8573,13 @@ addr = [
     "https://mega.nz/file/CWwiAB4A#jzG_LA0JpbtpY5ZwnyosX78UUTIBpqXVwu1_vNzaTpA",
 ]
 genre = "PSYCHIC MAXX CRASH"
-impr = "14"
-total = "20696"
-total_n = "12935"
-median = "936.5"
-avg = "923.92"
+impr = "16"
+total = "23864"
+total_n = "14915"
+median = "940"
+avg = "932.18"
 regist = "2026/10/19 23:58"
-update = "2026/11/29 15:12"
+update = "2026/11/30 02:30"
 
 [[entries]]
 no = "470"
@@ -8574,13 +8589,13 @@ title = "１２６７ ２３５６"
 size = "69632 KB"
 addr = ["https://www.mediafire.com/file/3iqy1m9x9x20qka/12672356_BMS_ogg.zip/file"]
 genre = "奇異稿笑音楽"
-impr = "15"
-total = "12262.45"
-total_n = "10663"
+impr = "17"
+total = "13486.05"
+total_n = "11727"
 median = "700"
-avg = "710.86"
+avg = "689.82"
 regist = "2026/10/19 23:58"
-update = "2026/11/29 15:14"
+update = "2026/11/29 21:55"
 
 [[entries]]
 no = "471"
@@ -8595,13 +8610,13 @@ addr = [
     "https://drive.google.com/uc?export=download&id=17e9YF0CFLe2fOxbiXM1x9GeQ8OX3Q_M3",
 ]
 genre = "Breakcore"
-impr = "13"
-total = "19321.6"
-total_n = "12076"
-median = "940"
-avg = "928.92"
+impr = "14"
+total = "20921.6"
+total_n = "13076"
+median = "945"
+avg = "934"
 regist = "2026/10/19 23:58"
-update = "2026/11/29 15:20"
+update = "2026/11/29 21:56"
 
 [[entries]]
 no = "472"
@@ -8617,13 +8632,13 @@ addr = [
     "https://drive.google.com/file/d/1Kb3xNCrKrtMd4dUHn9IrYmDLcb4ofWyg/view?usp=sharing~~",
 ]
 genre = "UPTEMPO HARDCORE"
-impr = "18"
-total = "20195.37"
-total_n = "17261"
-median = "972.5"
-avg = "958.94"
+impr = "19"
+total = "21365.37"
+total_n = "18261"
+median = "975"
+avg = "961.1"
 regist = "2026/10/19 23:58"
-update = "2026/11/29 15:26"
+update = "2026/11/29 21:57"
 
 [[entries]]
 no = "473"
@@ -8638,13 +8653,13 @@ addr = [
     "https://drive.google.com/file/d/19kZ-kRJLBs2l5dXSO4eSr7av8G7tm7s1/view?usp=sharing",
 ]
 genre = "CARNIVOROUS INDUSTRIAL"
-impr = "25"
-total = "38364.8"
-total_n = "23978"
+impr = "27"
+total = "41404.8"
+total_n = "25878"
 median = "977"
-avg = "959.12"
+avg = "958.44"
 regist = "2026/10/19 23:59"
-update = "2026/11/29 15:32"
+update = "2026/11/30 02:30"
 
 [[entries]]
 no = "474"
@@ -8654,13 +8669,13 @@ title = "Witch Witch Witch Witch Witch Witch Witch"
 size = "176200 KB"
 addr = ["https://drive.google.com/file/d/1_ShZwBbq6wdWZ7rbkcVMzboexLkK65i5/view?usp=sharing"]
 genre = "Experimental"
-impr = "9"
-total = "9349.5"
-total_n = "8130"
-median = "945"
-avg = "903.33"
+impr = "10"
+total = "10499.5"
+total_n = "9130"
+median = "950"
+avg = "913"
 regist = "2026/10/19 23:59"
-update = "2026/11/29 15:33"
+update = "2026/11/29 21:59"
 
 [[entries]]
 no = "475"
@@ -8675,13 +8690,13 @@ addr = [
     "https://drive.google.com/file/d/1PCexEooPSl4nsP7KYIQkWW09ehq2ri_C/view?usp=sharing",
 ]
 genre = "FOUR ON THE FLOOR"
-impr = "37"
-total = "57997.8"
-total_n = "32221"
+impr = "39"
+total = "61489.8"
+total_n = "34161"
 median = "955"
-avg = "870.83"
+avg = "875.92"
 regist = "2026/10/20 00:07"
-update = "2026/11/29 15:36"
+update = "2026/11/29 21:59"
 
 [[teams]]
 no = "175"

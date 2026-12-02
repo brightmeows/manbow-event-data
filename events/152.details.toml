@@ -21297,8 +21297,9 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/araiyozuki/r34dy-4-pl4y3r-2-h0r1z0n"]
-comment_updated = "2026年10月20日 00:14"
+comment_updated = "2026年12月01日 23:12"
 comment = """
+(2026年12月01日 23:12 更新)
 (2026年10月20日 00:14 更新)
 自分の思うリズム難ArtcoreをChiptuneで作ってみました。
 BGAは間に合いませんでした。昇進します。
@@ -21308,8 +21309,13 @@ BGAは間に合いませんでした。昇進します。
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/19 23:42"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "作品のアップデート"
 
 [[details]]
 num = "443"

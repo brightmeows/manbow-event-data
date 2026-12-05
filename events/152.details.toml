@@ -5026,7 +5026,7 @@ artist = "Pafa   URL"
 genre = "Hitech Combined"
 genre_sub = "Original・Self"
 source = "-----"
-bga = "BGI(BGA) under construction・Self"
+bga = "none・none"
 charts = "CHART_3 (★x5～★x12)"
 bpm = "180"
 tags = [
@@ -5034,8 +5034,9 @@ tags = [
     "-----",
 ]
 production = "非公開"
-comment_updated = "2026年10月19日 02:59"
+comment_updated = "2026年12月05日 08:43"
 comment = """
+(2026年12月05日 08:43 更新)
 (2026年10月19日 02:59 更新)
 There was a serious problem in the SP ANOTHER chart, so  there was a fix. I apologize for the inconvinience. /
 SP ANOTHER チャートに深刻な問題があったため、修正が行われました。 ご不便をおかけして申し訳ございません。

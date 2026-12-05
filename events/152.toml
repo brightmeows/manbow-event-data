@@ -128,13 +128,13 @@ title = "【業界初！】音ゲーが上達するエナジードリンクだ�
 size = "33439 KB"
 addr = ["https://drive.google.com/drive/folders/122Qp3w1y0_fcNzQAShTcyUF4bMMCBtA9?usp=drive_link"]
 genre = "あなたにオススメの動画"
-impr = "74"
-total = "74985.78"
-total_n = "65777"
-median = "934.5"
-avg = "888.87"
+impr = "75"
+total = "76011.78"
+total_n = "66677"
+median = "934"
+avg = "889.02"
 regist = "2026/10/01 23:03"
-update = "2026/12/05 03:58"
+update = "2026/12/05 05:47"
 
 [[entries]]
 no = "8"
@@ -165,13 +165,13 @@ addr = [
     "https://drive.google.com/file/d/1DJO0myXCu6FEr0Tz---Xxp6l4duQMV5W/view?usp=drive_link",
 ]
 genre = "Future ArtCore"
-impr = "55"
-total = "56746.75"
-total_n = "49345"
+impr = "56"
+total = "57839.25"
+total_n = "50295"
 median = "930"
-avg = "897.18"
+avg = "898.12"
 regist = "2026/10/01 23:03"
-update = "2026/12/05 03:36"
+update = "2026/12/05 08:14"
 
 [[entries]]
 no = "10"
@@ -356,13 +356,13 @@ addr = [
     "※BGAについて、mpg形式とmp4形式の両方を同梱しています。",
 ]
 genre = "EXHAUSTIVE TRANCECORE"
-impr = "77"
-total = "117608"
-total_n = "73505"
+impr = "78"
+total = "119096"
+total_n = "74435"
 median = "975"
-avg = "954.61"
+avg = "954.29"
 regist = "2026/10/01 23:05"
-update = "2026/12/05 02:37"
+update = "2026/12/05 07:51"
 
 [[entries]]
 no = "21"
@@ -467,13 +467,13 @@ addr = [
     "https://drive.google.com/file/d/1Dtm-peUbu8_LWil9mpLfLK4BFzQvfF17/view?usp=sharing",
 ]
 genre = "Dist.Guitar vs Uplifting Trance"
-impr = "66"
-total = "72837.18"
-total_n = "62254"
-median = "962"
-avg = "943.24"
+impr = "67"
+total = "73954.53"
+total_n = "63209"
+median = "960"
+avg = "943.41"
 regist = "2026/10/01 23:06"
-update = "2026/12/05 02:37"
+update = "2026/12/05 07:51"
 
 [[entries]]
 no = "27"
@@ -614,13 +614,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/tkb82bdpddszxdvsqlqo6/Crim-Nanakusa-_wav.7z?rlkey=5ppr0nxj8w5q06v55oyuygdgt&st=u765t8pf&dl=1",
 ]
 genre = "Protean"
-impr = "63"
-total = "105094.8"
-total_n = "58386"
-median = "960"
-avg = "926.76"
+impr = "64"
+total = "106750.8"
+total_n = "59306"
+median = "955"
+avg = "926.65"
 regist = "2026/10/01 23:07"
-update = "2026/12/05 01:05"
+update = "2026/12/05 05:49"
 
 [[entries]]
 no = "35"
@@ -1014,13 +1014,13 @@ addr = [
     "https://drive.google.com/file/d/1RPX0BAHN5RcSqZE9V8iHGkDDAZcp2d57/view?usp=drive_link",
 ]
 genre = "TRANCECORE"
-impr = "54"
-total = "56873.64"
-total_n = "49029"
+impr = "55"
+total = "57940.84"
+total_n = "49949"
 median = "940"
-avg = "907.94"
+avg = "908.16"
 regist = "2026/10/01 23:09"
-update = "2026/12/05 04:24"
+update = "2026/12/05 07:49"
 
 [[entries]]
 no = "57"
@@ -1158,13 +1158,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/obnj4xdseyz1975hijwwf/legend_g-ranker_patch_20261028.zip?rlkey=9qztokj8r5lxyy00eny6jfdbk&st=zxi665pt&dl=0",
 ]
 genre = "J-CORE"
-impr = "47"
-total = "47299"
-total_n = "40775"
+impr = "48"
+total = "48331.4"
+total_n = "41665"
 median = "900"
-avg = "867.55"
+avg = "868.02"
 regist = "2026/10/01 23:10"
-update = "2026/12/04 23:34"
+update = "2026/12/05 06:28"
 
 [[entries]]
 no = "64"
@@ -1690,13 +1690,13 @@ addr = [
     "https://drive.google.com/file/d/1idsFKk-3ROwVW9ashqJifiH2tS8zqji0/view?usp=sharing",
 ]
 genre = "Hitech Combined"
-impr = "29"
-total = "27454.88"
-total_n = "23668"
-median = "835"
-avg = "816.13"
+impr = "30"
+total = "28452.48"
+total_n = "24528"
+median = "847.5"
+avg = "817.6"
 regist = "2026/10/01 23:12"
-update = "2026/12/05 00:10"
+update = "2026/12/05 08:43"
 
 [[entries]]
 no = "92"
@@ -1881,13 +1881,13 @@ addr = [
     "https://drive.google.com/file/d/1JbHsA1pWaAhXpDaXb474OeH7jen3igPd",
 ]
 genre = "J-Core"
-impr = "31"
-total = "32853.6"
-total_n = "28080"
-median = "950"
-avg = "905.8"
+impr = "32"
+total = "33912.45"
+total_n = "28985"
+median = "946.5"
+avg = "905.78"
 regist = "2026/10/01 23:14"
-update = "2026/12/05 00:20"
+update = "2026/12/05 06:36"
 
 [[entries]]
 no = "102"
@@ -2172,13 +2172,13 @@ title = "Parallax"
 size = "117658 KB"
 addr = ["https://drive.google.com/file/d/1wGvbBULXNyqRSOglOyE-FtJgsb9w9-It/view?usp=sharing"]
 genre = "SYMPHONIC ROCK"
-impr = "32"
-total = "41080.32"
-total_n = "28528"
-median = "925"
-avg = "891.5"
+impr = "33"
+total = "42426.72"
+total_n = "29463"
+median = "930"
+avg = "892.81"
 regist = "2026/10/01 23:19"
-update = "2026/12/05 00:37"
+update = "2026/12/05 06:54"
 
 [[entries]]
 no = "119"
@@ -2240,13 +2240,13 @@ title = "Barrier"
 size = "286019 KB"
 addr = ["https://drive.google.com/file/d/1sLy1-E44MjFGe_6fF1kGFesK3gC6FOWi/view?usp=sharing"]
 genre = "ARTCORE"
-impr = "30"
-total = "46524.6"
-total_n = "25847"
+impr = "31"
+total = "48162.6"
+total_n = "26757"
 median = "910"
-avg = "861.56"
+avg = "863.12"
 regist = "2026/10/01 23:24"
-update = "2026/12/05 00:39"
+update = "2026/12/05 06:50"
 
 [[entries]]
 no = "123"
@@ -2256,13 +2256,13 @@ title = "Photonic"
 size = "82442 KB"
 addr = ["https://drive.google.com/file/d/1IUz5sj_WSug30gYpH-bkv4W4mv_hawhf/view?usp=sharing"]
 genre = "MELODIC ELECTRONICA"
-impr = "26"
-total = "22050"
-total_n = "22050"
+impr = "27"
+total = "22990"
+total_n = "22990"
 median = "920"
-avg = "848.07"
+avg = "851.48"
 regist = "2026/10/01 23:28"
-update = "2026/12/05 00:41"
+update = "2026/12/05 06:55"
 
 [[entries]]
 no = "124"
@@ -2304,13 +2304,13 @@ title = "死静"
 size = "113629 KB"
 addr = ["https://drive.google.com/file/d/1Hzgobrb5vP1_pwUbazRJylyhm71M6dxZ/view?usp=sharing"]
 genre = "DOWNER TRANCE"
-impr = "28"
-total = "21120"
-total_n = "21120"
-median = "845"
-avg = "754.28"
+impr = "29"
+total = "22000"
+total_n = "22000"
+median = "850"
+avg = "758.62"
 regist = "2026/10/01 23:32"
-update = "2026/12/05 00:42"
+update = "2026/12/05 06:53"
 
 [[entries]]
 no = "127"
@@ -2540,13 +2540,13 @@ title = "DANCING WITH  Mocha float  TILL SUNRISE"
 size = "50585 KB"
 addr = ["https://www.mediafire.com/file/pxjvc14b3xxbzbw/mocha.zip/file"]
 genre = "PING HOUSE"
-impr = "29"
-total = "30462.12"
-total_n = "26036"
+impr = "30"
+total = "31585.32"
+total_n = "26996"
 median = "930"
-avg = "897.79"
+avg = "899.86"
 regist = "2026/10/02 02:12"
-update = "2026/12/05 00:51"
+update = "2026/12/05 06:20"
 
 [[entries]]
 no = "140"
@@ -2655,13 +2655,13 @@ title = "Dream.mp3"
 size = "10000 KB"
 addr = ["https://drive.google.com/file/d/1EZov6xw4aPVtj8WMrZDEezlqMTuE0n6_/view?usp=sharing"]
 genre = "dream"
-impr = "24"
-total = "19756.8"
-total_n = "16464"
-median = "720"
-avg = "686"
+impr = "25"
+total = "20596.8"
+total_n = "17164"
+median = "700"
+avg = "686.56"
 regist = "2026/10/02 19:10"
-update = "2026/12/05 00:55"
+update = "2026/12/05 06:48"
 
 [[entries]]
 no = "146"
@@ -2671,13 +2671,13 @@ title = "lost one"
 size = "48000 KB"
 addr = ["https://drive.google.com/file/d/1WpGz4ZTWx7XrgMYrRo7eB19YIhDVQ9aT/view?usp=sharing"]
 genre = "N/A"
-impr = "27"
-total = "15091.15"
-total_n = "13355"
-median = "400"
-avg = "494.62"
+impr = "28"
+total = "16051.65"
+total_n = "14205"
+median = "452.5"
+avg = "507.32"
 regist = "2026/10/02 19:15"
-update = "2026/12/05 00:56"
+update = "2026/12/05 06:47"
 
 [[entries]]
 no = "147"
@@ -2844,13 +2844,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/ft900telpuh5dnz42no4b/legend_g-fs_append_movie_20261016.zip?rlkey=di01lkfvg3509onx74hzcqlf4&st=y8472jit&dl=0",
 ]
 genre = "Doujin Trance"
-impr = "32"
-total = "44884.8"
-total_n = "28053"
-median = "905.5"
-avg = "876.65"
+impr = "33"
+total = "46292.8"
+total_n = "28933"
+median = "905"
+avg = "876.75"
 regist = "2026/10/04 18:04"
-update = "2026/12/05 01:02"
+update = "2026/12/05 06:21"
 
 [[entries]]
 no = "156"
@@ -3355,13 +3355,13 @@ addr = [
     "(35.3MB)",
 ]
 genre = "Alternative"
-impr = "26"
-total = "26640.56"
-total_n = "22966"
-median = "930"
-avg = "883.3"
+impr = "27"
+total = "27742.56"
+total_n = "23916"
+median = "935"
+avg = "885.77"
 regist = "2026/10/09 12:20"
-update = "2026/12/05 01:22"
+update = "2026/12/05 06:35"
 
 [[entries]]
 no = "182"
@@ -3510,13 +3510,13 @@ title = "月下庭園"
 size = "99864 KB"
 addr = ["https://drive.google.com/file/d/1dY2IZ9FJxxnTD8wZaDumLvkIxFumGOJZ/view?usp=sharing"]
 genre = "Oriental Artcore"
-impr = "34"
-total = "37775.79"
-total_n = "32287"
+impr = "35"
+total = "38939.94"
+total_n = "33282"
 median = "970"
-avg = "949.61"
+avg = "950.91"
 regist = "2026/10/10 00:00"
-update = "2026/12/05 05:05"
+update = "2026/12/05 08:30"
 
 [[entries]]
 no = "190"
@@ -3705,13 +3705,13 @@ title = "Bridge Light 18:42"
 size = "101816 KB"
 addr = ["https://www.dropbox.com/scl/fi/477jgploswz7yxbmzs0oq/Regats_and-Bridge-Light-1842.zip?rlkey=x8oehz9od3uo52x0l1mqv8doh&st=ho5q575w&dl=1"]
 genre = "Melodic Progressive House"
-impr = "34"
-total = "37300.96"
-total_n = "32156"
-median = "977"
-avg = "945.76"
+impr = "35"
+total = "38408.76"
+total_n = "33111"
+median = "975"
+avg = "946.02"
 regist = "2026/10/11 21:00"
-update = "2026/12/05 03:35"
+update = "2026/12/05 06:16"
 
 [[entries]]
 no = "201"
@@ -4225,13 +4225,13 @@ title = "Bleeding Dusk"
 size = "198000 KB"
 addr = ["https://drive.google.com/file/d/1AJ4inlXwDuzASFN3bgc2e6lhJ4Wuxruh/view?usp=sharing"]
 genre = "Hardcore"
-impr = "22"
-total = "25934.4"
-total_n = "16209"
+impr = "23"
+total = "27374.4"
+total_n = "17109"
 median = "700"
-avg = "736.77"
+avg = "743.86"
 regist = "2026/10/14 21:57"
-update = "2026/12/05 02:05"
+update = "2026/12/05 06:48"
 
 [[entries]]
 no = "229"
@@ -4425,13 +4425,13 @@ addr = [
     "https://drive.google.com/file/d/1nZM3-uJnfmAf0CgBkwXqmkpuOLuwX7oK/view?usp=sharing",
 ]
 genre = "Irreale"
-impr = "44"
-total = "75654"
-total_n = "42030"
+impr = "46"
+total = "79119"
+total_n = "43955"
 median = "980"
-avg = "955.22"
+avg = "955.54"
 regist = "2026/10/15 22:06"
-update = "2026/12/05 03:36"
+update = "2026/12/05 08:29"
 
 [[entries]]
 no = "240"
@@ -4614,13 +4614,13 @@ title = "A Summer That Never Was"
 size = "100921 KB"
 addr = ["https://drive.google.com/file/d/16jlMjoCVOmTyOQ18dgYnTGIImExlf3Xv/view?usp=sharing"]
 genre = "Emotional Expression"
-impr = "31"
-total = "52761.6"
-total_n = "29312"
-median = "975"
-avg = "945.54"
+impr = "32"
+total = "54543.6"
+total_n = "30302"
+median = "977.5"
+avg = "946.93"
 regist = "2026/10/15 23:44"
-update = "2026/12/05 02:23"
+update = "2026/12/05 08:28"
 
 [[entries]]
 no = "251"
@@ -4727,13 +4727,13 @@ title = "untitled_project_02"
 size = "37888 KB"
 addr = ["https://drive.google.com/file/d/1hzL19uv1AuN6TqIpsZOneFD4042yyDcU/view?usp=sharing"]
 genre = "Freeform Hardcore"
-impr = "32"
-total = "54505.8"
-total_n = "30281"
-median = "972.5"
-avg = "946.28"
+impr = "33"
+total = "56287.8"
+total_n = "31271"
+median = "975"
+avg = "947.6"
 regist = "2026/10/16 00:14"
-update = "2026/12/05 02:27"
+update = "2026/12/05 08:27"
 
 [[entries]]
 no = "257"
@@ -4763,13 +4763,13 @@ addr = [
     "https://drive.google.com/file/d/1lGhqW31b3So0l5_9UjHBJ9vTNoeDMtF1/view?usp=share_link",
 ]
 genre = "Still burning, still brilliant."
-impr = "34"
-total = "56500.2"
-total_n = "31389"
-median = "955"
-avg = "923.2"
+impr = "35"
+total = "58264.2"
+total_n = "32369"
+median = "960"
+avg = "924.82"
 regist = "2026/10/16 00:21"
-update = "2026/12/05 02:28"
+update = "2026/12/05 08:28"
 
 [[entries]]
 no = "259"
@@ -4924,13 +4924,13 @@ title = "Into the HIVE"
 size = "38613 KB"
 addr = ["https://drive.google.com/file/d/1uRGvkGNCw5mKjRC89nPhotmdT4JQJZvS/"]
 genre = "HiTECH"
-impr = "32"
-total = "48195.2"
-total_n = "30122"
-median = "972.5"
-avg = "941.31"
+impr = "33"
+total = "49627.2"
+total_n = "31017"
+median = "970"
+avg = "939.9"
 regist = "2026/10/16 09:22"
-update = "2026/12/05 02:35"
+update = "2026/12/05 06:34"
 
 [[entries]]
 no = "268"
@@ -5143,13 +5143,13 @@ addr = [
     "https://drive.google.com/file/d/1E2CCGxliZil9mm0_CSbXu3lQWHXGkK6k/view?usp=sharing",
 ]
 genre = "DRUM & BASS"
-impr = "33"
-total = "35523.5"
-total_n = "30890"
-median = "967"
-avg = "936.06"
+impr = "34"
+total = "36627.5"
+total_n = "31850"
+median = "963.5"
+avg = "936.76"
 regist = "2026/10/17 12:56"
-update = "2026/12/05 02:49"
+update = "2026/12/05 07:43"
 
 [[entries]]
 no = "280"
@@ -5168,13 +5168,13 @@ addr = [
     "https://drive.google.com/file/d/1oUvFKm9Kz78vstJSlrO8IeSzyx92hQJC/view?usp=sharing",
 ]
 genre = "PROGRESSIVE ELECTRONIC-ROCK"
-impr = "26"
-total = "27253.85"
-total_n = "23699"
-median = "955"
-avg = "911.5"
+impr = "27"
+total = "28150.85"
+total_n = "24479"
+median = "950"
+avg = "906.62"
 regist = "2026/10/17 13:20"
-update = "2026/12/05 02:49"
+update = "2026/12/05 07:45"
 
 [[entries]]
 no = "281"
@@ -5209,13 +5209,13 @@ addr = [
     "https://drive.google.com/file/d/1FUSr9jHpPhGhQA9QJQb5g3aWx8YsVFXH/view?usp=sharing",
 ]
 genre = "POST-HARDCORE"
-impr = "23"
-total = "24041.46"
-total_n = "21089"
-median = "962"
-avg = "916.91"
+impr = "24"
+total = "24896.46"
+total_n = "21839"
+median = "955.5"
+avg = "909.95"
 regist = "2026/10/17 14:00"
-update = "2026/12/05 02:50"
+update = "2026/12/05 07:10"
 
 [[entries]]
 no = "283"
@@ -5292,13 +5292,13 @@ addr = [
     "https://drive.google.com/file/d/1c5OO_udH9brd_DyJkAAkbR65uJzgXmqT/view?usp=sharing",
 ]
 genre = "PIANO CORE"
-impr = "32"
-total = "36041.85"
-total_n = "30805"
+impr = "33"
+total = "37200.15"
+total_n = "31795"
 median = "970"
-avg = "962.65"
+avg = "963.48"
 regist = "2026/10/17 19:45"
-update = "2026/12/05 02:56"
+update = "2026/12/05 08:26"
 
 [[entries]]
 no = "288"
@@ -5448,13 +5448,13 @@ title = "おぼろまぼろ"
 size = "31289 KB"
 addr = ["https://drive.google.com/file/d/1tlSZ6DwcMwHZItKSSvDFIWgxrzF4tt57/view?usp=sharing"]
 genre = "夜の隙間"
-impr = "25"
-total = "26364.48"
-total_n = "22728"
+impr = "26"
+total = "27501.28"
+total_n = "23708"
 median = "950"
-avg = "909.12"
+avg = "911.84"
 regist = "2026/10/18 04:39"
-update = "2026/12/05 03:04"
+update = "2026/12/05 08:25"
 
 [[entries]]
 no = "297"
@@ -5584,13 +5584,13 @@ title = "Parametric Field"
 size = "59872 KB"
 addr = ["https://drive.google.com/file/d/1UGBO4B4NlJEj9mTI3hNIcappNCOpe0S6/view?usp=sharing"]
 genre = "PARAMETRICISM"
-impr = "26"
-total = "26521.3"
-total_n = "23062"
-median = "927.5"
-avg = "887"
+impr = "27"
+total = "27544.8"
+total_n = "23952"
+median = "920"
+avg = "887.11"
 regist = "2026/10/18 18:05"
-update = "2026/12/05 03:36"
+update = "2026/12/05 06:17"
 
 [[entries]]
 no = "305"
@@ -5827,13 +5827,13 @@ addr = [
     "https://drive.google.com/file/d/1JyOjLA68y2RIZ_dzAbqo8fWiGmgOWEhc/view?usp=sharing",
 ]
 genre = "HALLOWEEN HARDCORE"
-impr = "24"
-total = "40548.6"
-total_n = "22527"
-median = "966.5"
-avg = "938.62"
+impr = "25"
+total = "42222.6"
+total_n = "23457"
+median = "963"
+avg = "938.28"
 regist = "2026/10/19 00:00"
-update = "2026/12/04 23:52"
+update = "2026/12/05 07:06"
 
 [[entries]]
 no = "319"
@@ -5887,13 +5887,13 @@ addr = [
     "(WMV BGA)",
 ]
 genre = "MacGuffin"
-impr = "22"
-total = "22845.9"
-total_n = "19866"
-median = "952"
-avg = "903"
+impr = "23"
+total = "23909.65"
+total_n = "20791"
+median = "945"
+avg = "903.95"
 regist = "2026/10/19 01:13"
-update = "2026/12/04 23:53"
+update = "2026/12/05 06:40"
 
 [[entries]]
 no = "322"
@@ -5903,13 +5903,13 @@ title = "Sketch@Seoul"
 size = "58265 KB"
 addr = ["https://drive.google.com/file/d/1IqyDcYxjynZ7LMy6FRHQ5pS6uGVJyXzy/view?usp=sharing"]
 genre = "Y2K K-Techno"
-impr = "25"
-total = "25978.5"
-total_n = "22590"
+impr = "26"
+total = "27076.75"
+total_n = "23545"
 median = "950"
-avg = "903.6"
+avg = "905.57"
 regist = "2026/10/19 01:16"
-update = "2026/12/04 23:54"
+update = "2026/12/05 06:45"
 
 [[entries]]
 no = "323"
@@ -5951,13 +5951,13 @@ title = "The God Who Betrays The Divine"
 size = "45288 KB"
 addr = ["https://drive.google.com/uc?export=download&id=1zhBIcbrkFmMuNxWAS2SZs8fdo0tAlvzd"]
 genre = "BLACKENED DIGITAL HARDCORE"
-impr = "29"
-total = "45394.2"
-total_n = "25219"
-median = "909"
-avg = "869.62"
+impr = "30"
+total = "47068.2"
+total_n = "26149"
+median = "909.5"
+avg = "871.63"
 regist = "2026/10/19 02:11"
-update = "2026/12/04 23:55"
+update = "2026/12/05 08:24"
 
 [[entries]]
 no = "326"
@@ -6317,13 +6317,13 @@ addr = [
     "(wav)",
 ]
 genre = "Liquid DnB"
-impr = "24"
-total = "25084.56"
-total_n = "22004"
-median = "952.5"
-avg = "916.83"
+impr = "25"
+total = "26116.26"
+total_n = "22909"
+median = "950"
+avg = "916.36"
 regist = "2026/10/19 11:44"
-update = "2026/12/04 21:47"
+update = "2026/12/05 06:42"
 
 [[entries]]
 no = "346"
@@ -6613,13 +6613,13 @@ title = "spooky spooky"
 size = "54900 KB"
 addr = ["https://drive.google.com/file/d/1t4hmr23zXkTi5DneE7IhgOXXPpIcgWcf/view?usp=sharing"]
 genre = "Sigilkore"
-impr = "19"
-total = "15989.32"
-total_n = "13106"
-median = "690"
-avg = "689.78"
+impr = "20"
+total = "16937.26"
+total_n = "13883"
+median = "733.5"
+avg = "694.15"
 regist = "2026/10/19 16:51"
-update = "2026/12/04 22:01"
+update = "2026/12/05 05:50"
 
 [[entries]]
 no = "362"
@@ -6791,13 +6791,13 @@ addr = [
     "（SP AZOTHER.bme ダウンロード）",
 ]
 genre = "MUSIC GAME ELECTRONIC"
-impr = "21"
-total = "22456.44"
-total_n = "19359"
-median = "950"
-avg = "921.85"
+impr = "22"
+total = "23581.64"
+total_n = "20329"
+median = "952.5"
+avg = "924.04"
 regist = "2026/10/19 19:33"
-update = "2026/12/04 23:46"
+update = "2026/12/05 08:21"
 
 [[entries]]
 no = "372"
@@ -6865,13 +6865,13 @@ title = "孤独の花束"
 size = "17700 KB"
 addr = ["https://drive.google.com/file/d/14JxQ8RZ7LQP-mFKvqcDHeFFSmqjX85ET/view?usp=sharing"]
 genre = "vexatio"
-impr = "22"
-total = "21785.6"
-total_n = "18944"
+impr = "23"
+total = "22866.6"
+total_n = "19884"
 median = "900"
-avg = "861.09"
+avg = "864.52"
 regist = "2026/10/19 19:56"
-update = "2026/12/04 23:48"
+update = "2026/12/05 08:25"
 
 [[entries]]
 no = "376"
@@ -7038,13 +7038,13 @@ title = "DUNE"
 size = "41177 KB"
 addr = ["https://www.mediafire.com/file/w5yv1q1t74u7wu4/%255BNEOsampleFACTORY%255DDUNE.zip/file"]
 genre = "EPIC TECHNO / FILM SCORE TRACK"
-impr = "27"
-total = "46018.8"
-total_n = "25566"
-median = "975"
-avg = "946.88"
+impr = "28"
+total = "47719.8"
+total_n = "26511"
+median = "967.5"
+avg = "946.82"
 regist = "2026/10/19 20:57"
-update = "2026/12/05 03:59"
+update = "2026/12/05 06:44"
 
 [[entries]]
 no = "386"
@@ -7157,13 +7157,13 @@ title = "Abstract Deus"
 size = "45245 KB"
 addr = ["https://cube4927.com/BOF/%5BBOF22%5D%20AbstractDeus.zip"]
 genre = "Rustbased Act"
-impr = "20"
-total = "19268.28"
-total_n = "16902"
+impr = "21"
+total = "20225.88"
+total_n = "17742"
 median = "900"
-avg = "845.1"
+avg = "844.85"
 regist = "2026/10/19 21:32"
-update = "2026/12/05 00:01"
+update = "2026/12/05 06:30"
 
 [[entries]]
 no = "393"
@@ -7453,13 +7453,13 @@ addr = [
     "Only the preview audio in the _ogg folder is in .wav format.",
 ]
 genre = "Artcore"
-impr = "20"
-total = "20706.96"
-total_n = "18164"
-median = "945"
-avg = "908.2"
+impr = "21"
+total = "21750.06"
+total_n = "19079"
+median = "940"
+avg = "908.52"
 regist = "2026/10/19 22:12"
-update = "2026/12/04 22:15"
+update = "2026/12/05 06:31"
 
 [[entries]]
 no = "410"
@@ -7469,13 +7469,13 @@ title = "CROWNED 90's"
 size = "18900 KB"
 addr = ["https://www.dropbox.com/scl/fi/kswcdlfeu9g11t6hauzwu/NASA-CROWNED-90-s.zip?rlkey=er6r1uwzafp82mncr9oy5gyop&st=z9bk7oxi&dl=1"]
 genre = "Magolor soul meets SNES"
-impr = "46"
-total = "79720.2"
-total_n = "44289"
-median = "975.5"
-avg = "962.8"
+impr = "47"
+total = "81493.2"
+total_n = "45274"
+median = "976"
+avg = "963.27"
 regist = "2026/10/19 22:15"
-update = "2026/12/04 22:57"
+update = "2026/12/05 08:21"
 
 [[entries]]
 no = "411"
@@ -7712,13 +7712,13 @@ addr = [
     "[OGG]",
 ]
 genre = "SCI-FI HARDCORE"
-impr = "17"
-total = "16821.16"
-total_n = "14501"
-median = "919"
-avg = "853"
+impr = "18"
+total = "17824.56"
+total_n = "15366"
+median = "909.5"
+avg = "853.66"
 regist = "2026/10/19 22:59"
-update = "2026/12/04 22:22"
+update = "2026/12/05 06:29"
 
 [[entries]]
 no = "424"
@@ -7829,13 +7829,13 @@ title = "海基線 Japanese Re-arranged Ver."
 size = "124952 KB"
 addr = ["https://www.mediafire.com/file/p7g4csqwbks9j0w/%25E6%25B5%25B7%25E5%259F%25BA%25E7%25B7%259A_Japanese_Re-arranged_Ver.zip/file"]
 genre = "J-Rock"
-impr = "27"
-total = "42890.4"
-total_n = "23828"
-median = "935"
-avg = "882.51"
+impr = "28"
+total = "44600.4"
+total_n = "24778"
+median = "942.5"
+avg = "884.92"
 regist = "2026/10/19 23:23"
-update = "2026/12/04 22:24"
+update = "2026/12/05 08:19"
 
 [[entries]]
 no = "430"
@@ -7870,13 +7870,13 @@ addr = [
     "https://www.dropbox.com/scl/fi/1vfv970gx8sgdx85b82r7/_BGA.avi?rlkey=mcv6zxh6v0g5junco4ucbbkxw&st=baeb3kfn&dl=1",
 ]
 genre = "HARDSTYLE"
-impr = "47"
-total = "71990.4"
-total_n = "44994"
+impr = "48"
+total = "73574.4"
+total_n = "45984"
 median = "980"
-avg = "957.31"
+avg = "958"
 regist = "2026/10/19 23:24"
-update = "2026/12/04 22:24"
+update = "2026/12/05 08:18"
 
 [[entries]]
 no = "432"
@@ -7886,13 +7886,13 @@ title = "SAPIENS"
 size = "193139 KB"
 addr = ["https://drive.google.com/file/d/1Sc18LUtUkC5JVedw22NGR5xb1xG1CQGy/view?usp=sharing"]
 genre = "HUMAN / GENERATED"
-impr = "26"
-total = "38230.4"
-total_n = "23894"
-median = "947.5"
-avg = "919"
+impr = "27"
+total = "39782.4"
+total_n = "24864"
+median = "950"
+avg = "920.88"
 regist = "2026/10/19 23:26"
-update = "2026/12/05 01:03"
+update = "2026/12/05 08:17"
 
 [[entries]]
 no = "433"
@@ -8024,13 +8024,13 @@ addr = [
     "https://yellowmapleleaf.com/bms/ym68_cider_ogg_oraja.zip",
 ]
 genre = "J-Pop"
-impr = "29"
-total = "32321.25"
-total_n = "27625"
-median = "980"
-avg = "952.58"
+impr = "30"
+total = "33479.55"
+total_n = "28615"
+median = "981.5"
+avg = "953.83"
 regist = "2026/10/19 23:39"
-update = "2026/12/04 22:26"
+update = "2026/12/05 08:17"
 
 [[entries]]
 no = "440"
@@ -8300,13 +8300,13 @@ title = "-輪廻-"
 size = "7168 KB"
 addr = ["https://www.dropbox.com/scl/fi/mm9ey0ovkee8rmaq6navp/SOMON-rinnne.ogg.zip?rlkey=8npgalq164rjixmioa1swb39u&st=wh85zcjh&dl=1"]
 genre = "Ambient"
-impr = "28"
-total = "28987.92"
-total_n = "25428"
-median = "947.5"
-avg = "908.14"
+impr = "29"
+total = "30099.42"
+total_n = "26403"
+median = "950"
+avg = "910.44"
 regist = "2026/10/19 23:49"
-update = "2026/12/05 04:12"
+update = "2026/12/05 08:16"
 
 [[entries]]
 no = "456"
@@ -8599,13 +8599,13 @@ title = "１２６７ ２３５６"
 size = "69632 KB"
 addr = ["https://www.mediafire.com/file/3iqy1m9x9x20qka/12672356_BMS_ogg.zip/file"]
 genre = "奇異稿笑音楽"
-impr = "25"
-total = "19087.7"
-total_n = "16598"
+impr = "26"
+total = "20093.95"
+total_n = "17473"
 median = "700"
-avg = "663.92"
+avg = "672.03"
 regist = "2026/10/19 23:58"
-update = "2026/12/05 01:05"
+update = "2026/12/05 08:15"
 
 [[entries]]
 no = "471"

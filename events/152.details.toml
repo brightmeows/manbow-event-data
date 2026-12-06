@@ -26,11 +26,40 @@ tags = [
     "Difficulty-gimmick",
     "Player-beatoraja",
 ]
-production = "非公開"
+production = "Rest In Peace, Alya Putri."
 audition = ["https://soundcloud.com/nymphaquer/bof22-alya"]
-comment_updated = "2026年10月18日 00:53"
+comment_updated = "2026年12月07日 01:08"
 comment = """
-(2026年10月18日 00:53 更新)
+(2026年12月07日 01:08 更新)
+(日本語)
+2021年、僕の音楽家の旅が始まる前のこと。当時、僕は音楽紹介系チャンネルをやっていました。ある日、作品投稿フォームに「Gexza」という名前の人が自作曲を送ってくれました。
+彼女はプロデューサーとしてこの界隈で成功しようと頑張っていて、かなりの可能性を秘めた人でした。僕はその曲を受け付けて、彼女の作品を褒め、これからも頑張ってほしいと直接DMを送りました。
+最初はファンとクリエイターとしてのやり取りでしたが、次第に会話を重ねるうちに、友情が芽生えていきました。お互い、たわいもない冗談を言い合う仲になりました。僕自身が曲作りを始めたときには、彼女はいつも僕のそばで応援し、支えてくれました。かつて僕が彼女にしたように。
+僕たちは親友になりました。当時、僕が落ち込んだときにそばにいてくれたのは彼女だけでした。
+ここでは本人の希望のため詳しくは話しませんが、彼女はある出来事をきっかけに2年間ずっと活動を休止していたんです。その後、去年になって帰ってきて、その出来事についてすべて僕に話してくれました。また以前のように戻れるんだと思いました。それでも、彼女が無理をしていないか、話を聞いてあげられることがないか、常に気にかけていました。
+そのうちに彼女はいくつか曲を発表しました。僕はほっとして、すべて元通りになったんだと思いました。
+僕たちはまた少しずつお喋りするようになりました。そして彼女にBMSを紹介し、コミュニティ最大規模のイベントに参加したいことを話しました。参加するかどうか迷いもありましたが、彼女は何度も励ましてくれました。そのおかげで、僕は実際に参加し、どんなテーマで曲を作るか考えてみようと決心できました。
+その1か月後、2月21日。僕がBM5²への提出作品を制作している最中に、彼女が自ら命を絶ったという知らせが届きました。胸が沈み、何をする気力もなくなりました。彼女のことが頭から離れなくて、作品の制作は難航しました。
+すべての制作を終えた後も、その感覚は消えませんでした。胸の中にぽっかりと空いた穴は、埋まりませんでした。
+僕は、自分が知っている唯一の方法、音楽で彼女を悼むことにしました。曲を作ろうとしたんです。何度も何度も。でも、彼女が見ていたら、きっと僕がこんなふうになって作ることを望んでいない。ふとそう思って、いったん休んで自分自身を振り返ることにしました。その後、またゼロからやり直して、生まれたのがこの曲です。
+僕が彼女のことを思うとき、失った悲しみではなく、僕の人生にもたらしてくれた温もりや喜びを覚えていたい。その記憶をこのゲームの中に残したい。まだ始めたばかりだった僕が、すぐに大好きになったこのゲームの中に。
+Alya Putriへ
+もし、次の人生でもう一度僕たちが出会えたら、どうかまた仲良くしてね。
+Aquerより
+(English)
+In 2021, before any of my music journey started and I was one of those music promotion channels, I met someone online with the handle "Gexza" after someone sent a song of hers in my submission box.
+She was a producer, trying her best to make it in the scene and honestly she had a lot of potential. I accepted the submission and dmed her directly praising her work and encouraging her to keep going.
+We chatted for a while, it was mostly a fan to creator interaction, later however into a start of a friendship. We've been chatting, just being silly with one another and when I started producing she did the same to me as I did to her, always there and supportive.
+We became best friends and she was at the time the only one I had when I felt down.
+She did went on a hiatus after a incident I will not disclose due to her own wishes for 2 years straight before coming back last year and told me everything about it, I thought things would be the same, though I made sure to ask if she was okay and if she needed to talk often.
+She released a couple songs and I had a sigh of relief, thinking everything was back to how it was.
+We chatted a bit again and I introduced her to BMS and said how I was planning to join the biggest event of that community, but I had my doubts about it, she encouraged me enough times that I actually decided to try find what theme to make the song.
+A month after, on February 21 while working on my BM5² submission, news were delivered to me that she had taken her own life, my heart sank, my motivation to do anything went away, I struggled with my submission because I couldn't take my mind off it.
+Even after I finished all my projects the feeling, the gaping hole on my heart didn't go away.
+I decided to grieve the only way I knew, music, I did a lot of it, attempts after attempts but you know, she wouldn't like to see me like this, so I took a break reflected, came back to the drawing board and made this song, because I don't want to remember her by the loss, I want to remember her for the warmth and joy she brought to my life, right here in this game, the game that despite me being new, immediately felling in love with it.
+Alya Putri, if there was another chance we met again in a different life, I would love to be friends again.
+~ Aquer
+__________________________________________________________________________________________________________________
 [Metadata]
 song: ALYA
 artist: Aquer
@@ -59,6 +88,11 @@ https://vgen.co/Minato28507
 "I love this song. I took great care into charting this and I really hope you will find this fun and enjoyable!"
 ~ Echa
 https://x.com/echa_omega"""
+
+[[details.revisions]]
+ver = "7"
+date = "2026/10/18 00:53"
+note = "Added Bemuse support."
 
 [[details.revisions]]
 ver = "6"
@@ -91,9 +125,9 @@ date = "2026/10/01 23:01"
 note = "初版公開"
 
 [[details.revisions]]
-ver = "7"
+ver = "8"
 date = ""
-note = "Added Bemuse support."
+note = "Published the actual story behind the track."
 
 [[details]]
 num = "2"
@@ -921,7 +955,7 @@ note = "初版公開"
 
 [[details]]
 num = "18"
-artist = "クラリス・アルトマン  (movie : クラリス・アルトマン Illust:ラフィーナ・エルクシュタイン) URL"
+artist = "Shishamo illust: MiKaDo (クラリス・アルトマン) (movie : クラリス・アルトマン Illust:ラフィーナ・エルクシュタイン) URL"
 genre = "Hardcore"
 genre_sub = "Original・Self"
 source = "-----"
@@ -2063,7 +2097,7 @@ note = ".mpg BGA Error Fix"
 
 [[details]]
 num = "37"
-artist = "ラフィーナ・エルクシュタイン  (movie : アーデルハイト・ゴルドハール) URL"
+artist = "MiKaDo (mov:くるやのぶ) (ラフィーナ・エルクシュタイン) (movie : アーデルハイト・ゴルドハール) URL"
 genre = "Celtic Pop"
 genre_sub = "Original・Self"
 source = "-----"
@@ -2516,6 +2550,7 @@ tags = [
     "7Keys",
     "Lang-JP",
     "Video-sharing",
+    "Format-bms62",
     "Format-bmson",
     "Use-BGA",
     "Use-ogg",
@@ -2529,8 +2564,9 @@ tags = [
 ]
 production = "FL STUDIOAfter Effects"
 audition = ["https://soundcloud.com/inaharu8888/fortune"]
-comment_updated = "2026年10月16日 01:58"
+comment_updated = "2026年12月07日 00:27"
 comment = """
+(2026年12月07日 00:27 更新)
 (2026年10月16日 01:58 更新)
 Bemuseで遊べるようになりました！
 初参加です！
@@ -2541,8 +2577,13 @@ Bemuseで遊べるようになりました！
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/01 23:09"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "62進数版配布"
 
 [[details]]
 num = "47"
@@ -2589,7 +2630,7 @@ note = "BGAを追加"
 
 [[details]]
 num = "48"
-artist = "やわらかラリーハウス北村   URL"
+artist = "Quint (やわらかラリーハウス北村)  URL"
 genre = "Rally House"
 genre_sub = "Original・Self"
 source = "-----"
@@ -3069,6 +3110,7 @@ tags = [
     "Lang-JP",
     "Audition-Sound",
     "Video-sharing",
+    "Format-bms62",
     "Format-bmson",
     "Use-BGA",
     "Use-ogg",
@@ -3082,16 +3124,23 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/yossshy/bof22-spaceship"]
-comment_updated = "2026年10月16日 01:55"
+comment_updated = "2026年12月07日 00:32"
 comment = """
+(2026年12月07日 00:32 更新)
+(2026年12月06日 19:53 更新)
 (2026年10月16日 01:55 更新)
 Bemuseで遊べるようになりました！
 フットワークで浮遊感のある、宇宙な曲を作りました。よろしくお願いいたします。"""
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/01 23:09"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "62進数版配布"
 
 [[details]]
 num = "58"
@@ -3789,7 +3838,7 @@ note = "All the notes in all the BMS charts keep unchanged and no charts have be
 
 [[details]]
 num = "68"
-artist = "wnulll  (movie : MAX-LYB) URL"
+artist = "wnull (wnulll) (movie : MAX-LYB) URL"
 genre = "Drum and Bass"
 genre_sub = "Original・Self"
 source = "-----"
@@ -5010,9 +5059,9 @@ tags = [
 ]
 production = "×↑×↓"
 audition = ["https://soundcloud.com/sakamiya/ribidobe"]
-comment_updated = "2026年10月01日 23:23"
+comment_updated = "2026年12月07日 00:04"
 comment = """
-(2026年10月01日 23:23 更新)
+(2026年12月07日 00:04 更新)
 それは猛毒のような、恋慕に群がる人間の性。"""
 
 [[details.revisions]]
@@ -5761,7 +5810,7 @@ note = "初版公開"
 
 [[details]]
 num = "109"
-artist = "[Deus ex Machina]   URL"
+artist = "Roxx ([Deus ex Machina])  URL"
 genre = "SCHRANZ"
 genre_sub = "Original・Self"
 source = "-----"
@@ -5798,7 +5847,7 @@ note = "初版公開"
 
 [[details]]
 num = "110"
-artist = "明日雨  (movie : 明日雨) URL"
+artist = "∧STEЯ (明日雨) (movie : 明日雨) URL"
 genre = "ASTAREIN"
 genre_sub = "Original・Self"
 source = "-----"
@@ -6954,7 +7003,7 @@ note = "Change bms download link, add comment and bemuse link"
 
 [[details]]
 num = "135"
-artist = "ブランシュ・リーテ   URL"
+artist = "SKY. (ブランシュ・リーテ)  URL"
 genre = "BREAKCORE"
 genre_sub = "Original・Self"
 source = "-----"
@@ -7184,7 +7233,7 @@ note = "初版公開"
 
 [[details]]
 num = "139"
-artist = "xeninsect respect for aym  (movie : xeninsect) URL"
+artist = "xeninsect (xeninsect respect for aym) (movie : xeninsect) URL"
 genre = "PING HOUSE"
 genre_sub = "Original・Self"
 source = "-----"
@@ -8550,6 +8599,7 @@ bpm = "121"
 tags = [
     "7Keys",
     "Lang-JP",
+    "Format-bms62",
     "Format-bmson",
     "Use-BGA",
     "Use-ogg",
@@ -8562,8 +8612,10 @@ tags = [
 ]
 production = "天ぷら"
 audition = ["https://soundcloud.com/ebideath/lastsong"]
-comment_updated = "2026年10月18日 22:26"
+comment_updated = "2026年12月07日 00:36"
 comment = """
+(2026年12月07日 00:36 更新)
+(2026年12月06日 19:54 更新)
 (2026年10月18日 22:26 更新)
 Bemuseで遊べるようになりました！
 [ebideath]
@@ -8590,14 +8642,19 @@ AA大作戦もえびですさんに呼んでもらってと〜〜っても光栄
 この場を借りてになりますが、BMS界隈に新たな風を吹かせられるいい作品が揃っているチームになっていると思うので、ぜひ遊んでいただけたらと思います！"""
 
 [[details.revisions]]
+ver = "2"
+date = "2026/10/18 22:26"
+note = "譜面を一部修正しました。再度ダウンロードしていただけますと幸いです。"
+
+[[details.revisions]]
 ver = "1"
 date = "2026/10/07 23:29"
 note = "初版公開"
 
 [[details.revisions]]
-ver = "2"
+ver = "3"
 date = ""
-note = "譜面を一部修正しました。再度ダウンロードしていただけますと幸いです。"
+note = "62進数版配布"
 
 [[details]]
 num = "167"
@@ -9113,7 +9170,7 @@ note = "soundcloudへ楽曲を投稿しました。"
 
 [[details]]
 num = "176"
-artist = "DJ resaYs  (movie : Daniel Rotwind) URL"
+artist = "42SoL (DJ resaYs) (movie : Daniel Rotwind) URL"
 genre = "2step"
 genre_sub = "Original・Self"
 source = "-----"
@@ -9482,7 +9539,7 @@ note = "Added compact version (BGI+ogg)."
 
 [[details]]
 num = "183"
-artist = "WhiteXoon  (movie : TARA#376 BG: mitaiiii + TARA#376) URL"
+artist = "Star* & Axya (WhiteXoon) (movie : TARA#376 BG: mitaiiii + TARA#376) URL"
 genre = "LIFE STREAM"
 genre_sub = "Original・Self"
 source = "-----"
@@ -10213,7 +10270,7 @@ note = "初版公開"
 
 [[details]]
 num = "199"
-artist = "LoveNColoured  (movie : .xan) URL"
+artist = "holdmyapplejuice (LoveNColoured) (movie : .xan) URL"
 genre = "Hardcore-Techno"
 genre_sub = "Disq・Self"
 source = "-----"
@@ -10587,7 +10644,7 @@ note = "初版公開"
 
 [[details]]
 num = "205"
-artist = "xeninsect vs. Shigure 01  (movie : xeninsect) URL"
+artist = "xeninsect (xeninsect vs. Shigure 01) (movie : xeninsect) URL"
 genre = "BAD PIANO CORE"
 genre_sub = "Original・Self"
 source = "-----"
@@ -10697,7 +10754,7 @@ note = "初版公開"
 
 [[details]]
 num = "207"
-artist = "aigasa  (movie : aigasa) URL"
+artist = "藍蓑笠群外 (aigasa) (movie : aigasa) URL"
 genre = "17+"
 genre_sub = "Original・Self"
 source = "-----"
@@ -10744,7 +10801,7 @@ note = "初版公開"
 
 [[details]]
 num = "208"
-artist = "Frevis  (movie : ko_nyaku) URL"
+artist = "Favslater & Reanisz (Frevis) (movie : ko_nyaku) URL"
 genre = "Drum'n'Bass"
 genre_sub = "Original・Self"
 source = "-----"
@@ -11297,7 +11354,7 @@ note = "初版公開"
 
 [[details]]
 num = "217"
-artist = "14.14   URL"
+artist = "Daniel Rotwind (14.14)  URL"
 genre = "HOUSE"
 genre_sub = "Original・Self"
 source = "-----"
@@ -12010,7 +12067,7 @@ note = "URL Fixed"
 
 [[details]]
 num = "231"
-artist = "クレオパトラ7世   URL"
+artist = "Lamanya (クレオパトラ7世)  URL"
 genre = "Cho Khaos Pulseflip"
 genre_sub = "Original・Self"
 source = "-----"
@@ -12498,7 +12555,9 @@ charts = "CHART_3 (★x1～★x18)"
 bpm = "130"
 tags = [
     "7Keys",
+    "9Keys",
     "Lang-JP",
+    "Format-bms62",
     "Format-bmson",
     "Use-BGA",
     "Use-ogg",
@@ -12513,8 +12572,9 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/n_koh00/neon-satellite"]
-comment_updated = "2026年10月16日 01:51"
+comment_updated = "2026年12月07日 00:53"
 comment = """
+(2026年12月07日 00:53 更新)
 (2026年10月16日 01:51 更新)
 [こふ]
 サイバーチックにクールでポップな曲に仕上がりました。
@@ -12538,8 +12598,13 @@ Hyperの譜面を作成いたしました！
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/15 22:44"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "62進数版配布、9key追加"
 
 [[details]]
 num = "243"
@@ -13284,7 +13349,7 @@ note = "[Updated: 「定義されない明日」]"
 
 [[details]]
 num = "259"
-artist = "DJ TerraBilly_∇_727  (movie : HMAJ & .xan) URL"
+artist = "holdmyapplejuice (DJ TerraBilly_∇_727) (movie : HMAJ & .xan) URL"
 genre = "melancholic hardcore"
 genre_sub = "Original・Self"
 source = "-----"
@@ -16236,8 +16301,10 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/macguffin4983/macguffin-26-2"]
-comment_updated = "2026年11月17日 12:40"
+comment_updated = "2026年12月07日 00:24"
 comment = """
+(2026年12月07日 00:24 更新)
+BMSファイルに記載されているタイトルの誤字を修正しました。
 (2026年11月17日 12:40 更新)
 (2026年10月25日 23:56 更新)
 (2026年10月19日 21:05 更新)
@@ -16271,8 +16338,13 @@ MacGuffin #26-2 BGAに参加したApostropheです。
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/19 01:13"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "BMSファイルに記載されているタイトルの誤字を修正しました。"
 
 [[details]]
 num = "322"
@@ -19148,7 +19220,7 @@ note = "PMS譜面追加"
 
 [[details]]
 num = "389"
-artist = "KEKiite  (movie : KIRAzhl) URL"
+artist = "KEKiite (KEKiite) (movie : KIRAzhl) URL"
 genre = "Techcore"
 genre_sub = "Disq・Self"
 source = "-----"
@@ -19236,7 +19308,7 @@ note = "初版公開"
 
 [[details]]
 num = "391"
-artist = "Anti   URL"
+artist = "Anti (Anti)  URL"
 genre = "neurofunk"
 genre_sub = "Original・Self"
 source = "-----"
@@ -19290,7 +19362,7 @@ note = "初版公開"
 
 [[details]]
 num = "393"
-artist = "GODUCK   URL"
+artist = "GODUCK (GODUCK)  URL"
 genre = "dnb"
 genre_sub = "Original・Self"
 source = "-----"
@@ -19521,7 +19593,7 @@ note = "YouTube + SoundCloud"
 
 [[details]]
 num = "398"
-artist = "ディートリヒ・シュタイン  (movie : サイナス・ズェラント) URL"
+artist = "ポリセ (BGI: Quint) (ディートリヒ・シュタイン) (movie : サイナス・ズェラント) URL"
 genre = "microfunk"
 genre_sub = "Original・Self"
 source = "-----"
@@ -20526,7 +20598,7 @@ note = "初版公開"
 
 [[details]]
 num = "419"
-artist = "楊貴妃  (movie : SENALI) URL"
+artist = "天束 (楊貴妃) (movie : SENALI) URL"
 genre = "Schranz"
 genre_sub = "Original・Self"
 source = "-----"
@@ -21028,7 +21100,7 @@ note = "初版公開"
 
 [[details]]
 num = "435"
-artist = "AHC//26  (movie : DJ Adrichii, illust: Febbs!) URL"
+artist = "DJ Adrichii x h. x cusi (AHC//26) (movie : DJ Adrichii, illust: Febbs!) URL"
 genre = "P:SOPHIA PRISMATIC SEQUEL"
 genre_sub = "Original・Unit"
 source = "-----"
@@ -21170,7 +21242,7 @@ note = "初版公開"
 
 [[details]]
 num = "437"
-artist = "Ko_pro   URL"
+artist = "Ko_pro (Ko_pro)  URL"
 genre = "Botanical Artcore"
 genre_sub = "Original・Self"
 source = "-----"
@@ -21498,7 +21570,7 @@ note = "視聴用のSoundcloudの追加"
 
 [[details]]
 num = "446"
-artist = "モノゴン   URL"
+artist = "42SoL ft. yume lee (モノゴン)  URL"
 genre = "ARTCORE BREAKS"
 genre_sub = "Original・Self"
 source = "-----"

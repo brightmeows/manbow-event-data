@@ -3415,7 +3415,7 @@ note = "初版公開"
 
 [[details]]
 num = "62"
-artist = "OfficialAz3 feat. Echa  (movie : ! x -·) URL"
+artist = 'OfficialAz3 feat. Echa  (movie : Echa x BASSKNIVES as "! x -·") URL'
 genre = "sampled breaktanica"
 genre_sub = "Original・Self"
 source = "-----"
@@ -3441,8 +3441,9 @@ tags = [
 ]
 production = "非公開"
 audition = ["https://soundcloud.com/official-az3/the-world-of-viridian"]
-comment_updated = "2026年10月15日 15:21"
+comment_updated = "2026年12月09日 11:11"
 comment = """
+(2026年12月09日 11:11 更新)
 (2026年10月15日 15:21 更新)
 (2026年10月09日 14:29 更新)
 (2026年10月03日 00:05 更新)
@@ -3502,6 +3503,11 @@ DP #40826D (obj: Z6W2A) - ☆☆☆☆☆☆☆☆☆☆ (10)
 5K hard - ☆☆☆☆☆☆☆☆☆ (9)"""
 
 [[details.revisions]]
+ver = "4"
+date = "2026/10/15 15:21"
+note = "Added 5K Tag and fixed markdown error"
+
+[[details.revisions]]
 ver = "3"
 date = "2026/10/09 14:29"
 note = "DPA and PMS had a missing BGA note. So, this update fixes the said issue at a cost of changing the download link to a new one. All the BMS remains unchanged. Thank you for your understanding ^^"
@@ -3517,9 +3523,9 @@ date = "2026/10/01 23:10"
 note = "初版公開"
 
 [[details.revisions]]
-ver = "4"
+ver = "5"
 date = ""
-note = "Added 5K Tag and fixed markdown error"
+note = "Revealed the BGA alias as &quot;Echa x BASSKNIVES&quot;"
 
 [[details]]
 num = "63"

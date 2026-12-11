@@ -1344,8 +1344,9 @@ tags = [
     "Difficulty-senior",
 ]
 production = "非公開"
-comment_updated = "2026年11月06日 21:43"
+comment_updated = "2026年12月11日 21:23"
 comment = """
+(2026年12月11日 21:23 更新)
 (2026年11月06日 21:43 更新)
 (2026年10月09日 17:38 更新)
 10/09 17:38
@@ -6861,6 +6862,8 @@ tags = [
     "7Keys",
     "5Keys",
     "Lang-US",
+    "Audition-Sound",
+    "Video-sharing",
     "Use-BGI",
     "Use-ogg",
     "Gimmick-LongNote",
@@ -6869,7 +6872,10 @@ tags = [
     "Player-beatoraja",
 ]
 production = "非公開"
+audition = ["https://soundcloud.com/aeoliandtm/overload"]
+comment_updated = "2026年12月11日 22:40"
 comment = """
+(2026年12月11日 22:40 更新)
 Genre: Orchestral Neurofunk
 Title: OVERLOAD
 Artist: Aeolian
@@ -6886,8 +6892,13 @@ ANOTHER - ★★★★★★★★★ (9), obj: Chuang
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/02 00:05"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "Added YouTube  (Official Yobimo Release) and SoundCloud Embed"
 
 [[details]]
 num = "132"

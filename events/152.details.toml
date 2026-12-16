@@ -7749,6 +7749,7 @@ charts = "CHART_3 (★x2～★x12)"
 bpm = "200"
 tags = [
     "7Keys",
+    "14Keys",
     "Lang-JP",
     "Use-BGI",
     "Use-ogg",
@@ -7757,7 +7758,9 @@ tags = [
     "Difficulty-senior",
 ]
 production = "FL studio"
+comment_updated = "2026年12月16日 21:32"
 comment = """
+(2026年12月16日 21:32 更新)
 ーー天使の福音を、あなたに届けますーー
 もしかしたら初めましてかもしれません、どうもこんにちは！numutoです！
 カッコ可愛い感じのハピコアです！少し譜面難しいかも？でも楽しいのでOKで～す♪
@@ -7765,8 +7768,13 @@ comment = """
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/03 19:54"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "譜面を追加"
 
 [[details]]
 num = "151"

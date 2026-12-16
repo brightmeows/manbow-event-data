@@ -2743,7 +2743,11 @@ name = "numuto"
 team = "#億万長者と繋がりたい"
 title = "Angelic Affection"
 size = "30023 KB"
-addr = ["https://drive.google.com/file/d/1GxE5UCrvTBuAc4J26icbY7Qd47CkMPU3/view?usp=sharing"]
+addr = [
+    "https://drive.google.com/file/d/1IneTPp0_85D35WNLtJZVDRnMLtRAEDUR/view?usp=sharing",
+    "※2026/12/16以前にDLされた方は以下の追加データをDLしてください。",
+    "https://drive.google.com/file/d/1WbXcWt-orWrCHn0BwoG_tlD-v4i9SR_g/view?usp=sharing",
+]
 genre = "Happy Hardcore"
 impr = "52"
 total = "83791.8"
@@ -2751,7 +2755,7 @@ total_n = "46551"
 median = "927.5"
 avg = "895.21"
 regist = "2026/10/03 19:54"
-update = "2026/12/06 23:13"
+update = "2026/12/16 21:32"
 
 [[entries]]
 no = "151"

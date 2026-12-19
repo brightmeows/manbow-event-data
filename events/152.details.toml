@@ -7329,7 +7329,7 @@ note = "BGAを追加"
 
 [[details]]
 num = "141"
-artist = "Shugo Sekine feat.ゆきまめ  (movie : KeiuO + あの子) URL"
+artist = "MALVA. feat.ゆきまめ (Shugo Sekine) (movie : KeiuO + あの子) URL"
 genre = "神楽"
 genre_sub = "Original・Self"
 source = "-----"
@@ -7354,8 +7354,9 @@ tags = [
     "Player-beatoraja",
 ]
 production = "横浜スタジアム"
-comment_updated = "2026年10月10日 11:20"
+comment_updated = "2026年12月19日 21:39"
 comment = """
+(2026年12月19日 21:39 更新)
 (2026年10月10日 11:20 更新)
 玉響の露も涙もとどまらず 亡き人恋ふる宿の秋風
 【Music】Shugo Sekine
@@ -7416,8 +7417,13 @@ Shugo Sekineさん。
 
 [[details.revisions]]
 ver = "1"
-date = ""
+date = "2026/10/02 08:29"
 note = "初版公開"
+
+[[details.revisions]]
+ver = "2"
+date = ""
+note = "名義変更しました。"
 
 [[details]]
 num = "142"

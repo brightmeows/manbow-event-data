@@ -416,7 +416,11 @@ addr = [
     "OGG Version(43200KB):",
     "https://www.dropbox.com/scl/fi/47gf5r3cfqekvj40zfw9e/mumei26_ogg-void_creation_method.zip?rlkey=72ws158bvphvryj02sc4jle01&st=0feaq8mk&dl=0",
     "WAV Version(89700KB):",
-    "https://www.dropbox.com/scl/fi/2juxh8275ndjhpnwrfj5b/mumei26_wav-void_creation_method.zip?rlkey=53raushqt6z6rsjrxe3otl8jq&st=ai4hsk5g&dl=0",
+    "In a reason of Dropbox storage, wav. version pack was no longer available for download, since today. Please be informed.",
+    "---------------------------------------",
+    "Append Charts for DP (Charts Only):",
+    "https://www.dropbox.com/scl/fi/eauobcbtmnuukes5xyugv/mumei26-dp_append.zip?rlkey=8tttj60ohln5y1i6d946ndgn1&st=p4xyn0cc&dl=0",
+    "https://stellabms.xyz/upload/8774",
 ]
 genre = "Trancecore"
 impr = "44"
@@ -424,7 +428,7 @@ total = "366"
 median = "8"
 avg = "8.31"
 regist = "2026/05/11 00:16"
-update = "2026/06/07 23:51"
+update = "2026/12/20 03:11"
 
 [[entries]]
 no = "25"

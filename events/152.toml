@@ -349,9 +349,11 @@ title = "RE_EXECUTiON"
 size = "176824 KB"
 addr = [
     "wav(172MB)：",
-    "https://drive.google.com/file/d/1fQ6Kf1PkGCW7bAsusxB6ednOvx78pqH8/view?usp=drive_link",
+    "https://drive.google.com/file/d/1PPqsSegl0d6M16IeSP8nJxOJqzGTZIiA/view?usp=drive_link",
     "ogg(125MB)：",
-    "https://drive.google.com/file/d/1qHMBcSVjZ4cTlxSkp_uuqdP-mbQexrsC/view?usp=drive_link",
+    "https://drive.google.com/file/d/1RtNhq9lM5zzXuJEEmDQW01KOHs9YD3ep/view?usp=drive_link",
+    "譜面「SP BEGINNER」追加差分（※2026/12/26 15:59以前にダウンロードされた方向け）",
+    "https://drive.google.com/file/d/1sXpC9cYvAAl1gxnNSPmOr8exzRwZ2RIE/view?usp=drive_link",
     "※各ファイルの()内記載の容量はすべて解凍後の容量になります。",
     "※BGAについて、mpg形式とmp4形式の両方を同梱しています。",
 ]
@@ -362,7 +364,7 @@ total_n = "96004"
 median = "980"
 avg = "960.04"
 regist = "2026/10/01 23:05"
-update = "2026/12/17 17:46"
+update = "2026/12/26 16:05"
 
 [[entries]]
 no = "21"
